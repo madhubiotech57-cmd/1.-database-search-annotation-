@@ -1,0 +1,2596 @@
+RID: H512ZXX0014	
+Job Title:Sample_Query_Sequence_HBB				
+Program: BLASTP 
+Database: ClusteredNR clustered nr
+Query #1: Sample_Query_Sequence_HBB Query ID: lcl|Query_10151786 Length: 147
+
+Clusters producing significant alignments:
+                                                                  #          #          Scientific      Cluster                    Max    Total Query   E   Per.   Acc.                        
+Cluster Rep.                                                      Mem.       Taxa       Name            Ancestor        Taxid      Score  Score cover Value Ident  Len        Accession        
+Hb Monza protein [Homo sapiens]                                   1          1          Homo sapiens    human           9606       288    288   100%  2e-97 86.47  170        XEF57200.1       
+beta-globin [Homo sapiens]                                        1          1          Homo sapiens    human           9606       277    277   100%  2e-93 93.20  147        AAA35597.1       
+hemoglobin subunit beta-like [Canis lupus familiaris]             9          7          Canidae         dog, coyote,... 9608       275    275   100%  1e-92 89.80  147        NP_001257812.1   
+hemoglobin subunit delta [Ailuropoda melanoleuca]                 183        75         Boreoeutheria   placentals      1437010    273    273   100%  7e-92 89.80  147        NP_001291814.1   
+hemoglobin subunit beta-like [Ailuropoda melanoleuca]             20         19         Laurasiatheria  placentals      314145     273    273   100%  8e-92 89.80  147        NP_001291812.1   
+hemoglobin subunit beta [Rhynchonycteris naso]                    11         8          Chiroptera      bats            9397       271    271   100%  3e-91 89.12  147        KAM8815943.1     
+hypothetical protein PANDA_015769 [Ailuropoda melanoleuca]        1          1          Ailuropoda m... giant panda     9646       275    446   100%  3e-91 90.48  258        EFB18430.1       
+TPA: globin A2 [Pteropus vampyrus]                                1          1          Pteropus vam... large flying... 132908     272    272   100%  8e-91 88.44  193        SAI82279.1       
+PREDICTED: LOW QUALITY PROTEIN: hemoglobin subunit delta-like...  5          5          Cercopithecidae Old World mo... 9527       270    270   100%  9e-91 89.80  147        XP_011830554.1   
+hemoglobin beta-like protein, partial [Apibacter sp. B3889]       36         25         cellular org... cellular org... 131567     269    269   100%  4e-90 87.76  162        WP_221411036.1   
+hemoglobin subunit beta isoform X3 [Neomonachus schauinslandi]    19         11         Caniformia      carnivores      379584     267    267   100%  1e-89 86.39  147        XP_044775197.1   
+Hemoglobin subunit beta [Pteropus pselaphon]                      1          1          Pteropus pse... Bonin flying... 1496133    265    265   100%  1e-88 86.18  152        GAB9666058.1     
+Hemoglobin subunit beta [Pteropus alecto]                         1          1          Pteropus alecto black flying... 9402       272    518   100%  2e-88 89.12  363        ELK09417.1       
+RecName: Full=Hemoglobin subunit beta; AltName:...                2          2          Laurasiatheria  placentals      314145     264    264   99%   2e-88 86.30  146        P11752.1         
+beta-globin [Homo sapiens]                                        1          1          Homo sapiens    human           9606       263    263   87%   1e-87 100.00 175        AAA35952.1       
+hemoglobin subunit beta [Tamandua tetradactyla]                   1          1          Tamandua tet... southern tam... 48850      261    261   100%  3e-87 86.39  147        XP_076969900.1   
+hemoglobin subunit beta [Rhinolophus yonghoiseni]                 1          1          Rhinolophus ... Yong Hoi Sen... 2952509    263    263   100%  5e-87 85.71  204        KAN3658820.1     
+hemoglobin beta [Tarsius sp.]                                     5          4          Haplorrhini     primates        376913     259    259   99%   1e-86 84.93  146        765952B          
+hemoglobin subunit beta [Sorex araneus]                           4          4          Laurasiatheria  placentals      314145     259    259   100%  2e-86 84.35  147        XP_004618299.1   
+hemoglobin subunit beta [Tamiasciurus hudsonicus]                 1          1          Tamiasciurus... American red... 10009      258    258   100%  3e-86 83.67  147        KAO3035222.1     
+hemoglobin subunit beta [Octodon degus]                           8          7          Hystricomorpha  guinea pigs ... 33550      258    258   100%  4e-86 83.67  147        XP_004642055.1   
+hemoglobin subunit beta [Procyon lotor]                           1          1          Procyon lotor   raccoon         9654       258    258   100%  6e-86 81.63  147        GAC2893078.1     
+RecName: Full=Hemoglobin subunit beta; AltName:...                2          1          Ctenodactylu... northern gundi  10166      257    257   99%   9e-86 84.25  146        P20855.1         
+hemoglobin subunit beta [Sus scrofa]                              6          2          Suidae          pigs            9821       257    257   100%  9e-86 85.03  147        NP_001138313.1   
+RecName: Full=Hemoglobin subunit beta; AltName:...                3          2          Hippopotamus... hippopotamus    9833       257    257   99%   1e-85 85.62  146        P19016.1         
+RecName: Full=Hemoglobin subunit beta; AltName:...                31         20         Feliformia      carnivores      379583     257    257   98%   1e-85 85.42  146        P19646.1         
+hemoglobin subunit beta [Jaculus jaculus]                         1          1          Jaculus jaculus lesser Egypt... 51337      256    256   100%  3e-85 82.31  147        XP_004651012.1   
+hemoglobin subunit beta [Choloepus didactylus]                    1          1          Choloepus di... southern two... 27675      256    256   100%  3e-85 83.67  147        XP_037696241.1   
+hemoglobin subunit epsilon isoform X2 [Acinonyx jubatus]          2          2          Laurasiatheria  placentals      314145     256    256   100%  4e-85 80.95  147        XP_053059579.1   
+hemoglobin beta, partial [Callospermophilus lateralis]            4          2          Marmotini       rodents         337730     255    255   100%  5e-85 81.63  147        AGU26656.1       
+RecName: Full=Hemoglobin subunit beta; AltName:...                4          3          Spalacidae      rodents         337664     255    255   99%   6e-85 82.19  146        P02090.1         
+hemoglobin subunit beta [Heterocephalus glaber]                   5          1          Heterocephal... naked mole-rat  10181      254    254   100%  2e-84 82.31  147        NP_001297213.1   
+hemoglobin subunit beta [Antrozous pallidus]                      1          1          Antrozous pa... pallid bat      9440       254    254   100%  3e-84 84.35  147        KAN7624650.1     
+RecName: Full=Hemoglobin subunit beta; AltName:...                1          1          Lemur catta     Ring-tailed ... 9447       253    253   98%   5e-84 84.03  146        P02054.1         
+hemoglobin subunit beta-1/2 isoform 1x [Oryctolagus cuniculus]    1          1          Oryctolagus ... rabbit          9986       253    253   100%  9e-84 90.48  170        NP_001300972.1   
+Hemoglobin subunit beta [Manis javanica]                          3          2          Manis           placentals      9973       252    252   100%  2e-83 80.95  147        KAI5929176.1     
+hemoglobin subunit beta-1 [Rattus norvegicus]                     63         16         cellular org... cellular org... 131567     251    251   100%  2e-83 81.63  147        NP_150237.1      
+hemoglobin subunit beta [Erinaceus europaeus]                     3          1          Erinaceus eu... western Euro... 9365       251    251   100%  2e-83 81.63  147        XP_007533488.1   
+RecName: Full=Hemoglobin subunit beta [Sciurus carolinensis]      3          2          Sciurus         rodents         10001      251    251   99%   3e-83 82.88  146        B3EWD2.1         
+hemoglobin subunit epsilon isoform 3-T3 [Lycaon pictus]           1          1          Lycaon pictus   African hunt... 9622       251    251   100%  4e-83 79.59  147        KAM8923719.1     
+hemoglobin subunit epsilon-1 [Fukomys damarensis]                 8          8          Rodentia        rodents         9989       250    250   100%  6e-83 80.27  147        XP_010616265.1   
+beta-globin [Sigmodon hispidus]                                   1          1          Sigmodon his... hispid cotto... 42415      250    250   100%  7e-83 80.27  147        KAL1774471.1     
+hemoglobin subunit beta-2 [Mus musculus]                          13         6          cellular org... cellular org... 131567     249    249   100%  2e-82 80.27  147        NP_058652.1      
+RecName: Full=Hemoglobin subunit beta; AltName:...                3          3          Tupaia          placentals      9394       249    249   99%   3e-82 82.19  146        P02052.1         
+hemoglobin subunit epsilon [Erinaceus europaeus]                  3          2          Laurasiatheria  placentals      314145     249    249   100%  3e-82 77.55  147        XP_007533489.1   
+hemoglobin subunit epsilon [Sus scrofa]                           21         17         Boreoeutheria   placentals      1437010    248    248   100%  4e-82 77.55  147        NP_999612.1      
+Hemoglobin Subunit Beta [Manis pentadactyla]                      1          1          Manis pentad... Chinese pang... 143292     259    596   100%  4e-82 85.03  483        KAI5208935.1     
+hemoglobin subunit epsilon [Carlito syrichta]                     3          2          Haplorrhini     primates        376913     248    248   100%  8e-82 78.23  147        XP_008050888.1   
+hemoglobin, beta [Condylura cristata]                             9          5          Talpidae        moles, shrew... 9373       247    247   100%  9e-82 79.59  147        NP_001266192.1   
+hemoglobin subunit beta-like [Mustela nigripes]                   10         10         Mustelidae      weasel, mink... 9655       247    247   100%  9e-82 79.59  147        XP_059265584.1   
+hemoglobin subunit beta [Psammomys obesus]                        4          2          Gerbillinae     gerbils         10045      247    247   100%  9e-82 80.95  147        XP_055475096.1   
+hemoglobin subunit epsilon [Pipistrellus hanaki]                  1          1          Pipistrellus... Hanaki's dwa... 412090     248    248   100%  9e-82 77.55  174        XP_084750526.1   
+hemoglobin subunit epsilon isoform X1 [Choloepus didactylus]      5          5          Eutheria        placentals      9347       247    247   100%  1e-81 78.23  147        XP_037696238.1   
+hemoglobin subunit epsilon [Rhinolophus ferrumequinum]            16         16         Laurasiatheria  placentals      314145     247    247   100%  1e-81 77.55  147        XP_032974741.1   
+hypothetical protein MC885_013557 [Smutsia gigantea]              1          1          Smutsia giga... giant pangolin  1559511    262    754   100%  2e-81 85.03  628        KAK2494734.1     
+hemoglobin subunit beta [Globicephala melas]                      27         14         Cetacea         whales & dol... 9721       246    246   100%  2e-81 87.76  147        XP_030687064.1   
+hemoglobin subunit beta-A/B [Prionailurus iriomotensis]           1          1          Prionailurus... Iriomote cat    37030      252    475   100%  2e-81 81.63  301        GAB5577474.1     
+hemoglobin, epsilon 1 [Bos taurus]                                48         48         Eutheria        placentals      9347       246    246   100%  2e-81 77.55  147        NP_001103977.1   
+hemoglobin subunit beta-2 [Rattus norvegicus]                     3          3          cellular org... cellular org... 131567     246    246   100%  2e-81 78.91  147        NP_001104739.1   
+hemoglobin subunit epsilon [Monodelphis domestica]                1          1          Monodelphis ... gray short-t... 13616      246    246   100%  3e-81 76.87  147        XP_001365409.1   
+hemoglobin subunit epsilon isoform 2-T2 [Sus scrofa]              1          1          Sus scrofa      pig             9823       246    246   98%   3e-81 79.86  144        KAO0893621.1     
+hemoglobin subunit epsilon [Tenrec ecaudatus]                     6          6          Eutheria        placentals      9347       246    246   100%  3e-81 77.55  147        XP_075404663.1   
+hemoglobin subunit epsilon isoform 2-T2 [Urocitellus parryii]     3          2          Marmotini       rodents         337730     246    246   100%  4e-81 74.83  147        KAM4850973.1     
+hemoglobin subunit beta-like [Megascapheus bottae]                1          1          Megascapheus... Botta's pock... 3774380    246    246   100%  4e-81 79.59  147        XP_090204423.1   
+RecName: Full=Hemoglobin subunit beta [Tamiasciurus hudsonicus]   1          1          Tamiasciurus... American red... 10009      245    245   99%   5e-81 79.45  146        B3EWD8.1         
+RecName: Full=Hemoglobin subunit beta-S/F; AltName:...            21         8          Marmotini       rodents         337730     244    244   99%   1e-80 77.40  146        P07410.1         
+hemoglobin subunit epsilon isoform 1-T1 [Sus scrofa]              2          1          Sus scrofa      pig             9823       244    244   100%  1e-80 75.51  147        KAO0893620.1     
+hemoglobin subunit epsilon [Tupaia tana]                          2          2          Tupaia          placentals      9394       244    244   100%  1e-80 76.19  147        KAN7991170.1     
+hemoglobin subunit epsilon [Pipistrellus kuhlii]                  22         22         Laurasiatheria  placentals      314145     244    244   100%  2e-80 76.87  147        XP_036284037.1   
+Chain A, MODULE-SUBSTITUTED CHIMERA HEMOGLOBIN BETA-ALPHA [Hom... 1          1          Homo sapiens    human           9606       244    244   99%   2e-80 82.19  146        1CH4_A           
+hemoglobin subunit epsilon [Talpa occidentalis]                   1          1          Talpa occide... Iberian mole    50954      244    244   100%  2e-80 76.87  147        XP_037377646.1   
+beta-globin subunit [Peromyscus boylii]                           15         11         Peromyscus      rodents         10040      244    244   100%  2e-80 77.55  147        AJQ20777.1       
+hemoglobin subunit beta, partial [Trichechus manatus latirostris] 3          3          Trichechus      placentals      9776       244    244   97%   2e-80 81.12  143        XP_004391255.1   
+hemoglobin subunit beta isoform X3 [Acomys russatus]              4          2          Acomys          spiny mice      10067      243    243   100%  3e-80 78.23  147        XP_051005078.1   
+hemoglobin subunit epsilon-1-like [Desmodus rotundus]             5          5          Yangochiroptera bats            30560      243    243   100%  6e-80 76.87  147        XP_053781668.1   
+hemoglobin subunit delta [Loxodonta africana]                     6          4          Elephantidae    elephants       9780       243    243   100%  6e-80 80.95  147        NP_001267811.1   
+hemoglobin subunit delta [Scalopus aquaticus]                     3          2          Talpidae        moles, shrew... 9373       242    242   100%  8e-80 76.87  147        ADJ17355.1       
+hemoglobin subunit epsilon [Sciurus carolinensis]                 6          5          Sciuridae       rodents         55153      242    242   100%  9e-80 76.19  147        XP_047372796.1   
+hemoglobin subunit epsilon [Miniopterus natalensis]               2          2          Miniopterus     bats            9432       242    242   100%  9e-80 76.19  147        XP_016070463.1   
+hemoglobin subunit beta isoform X1 [Ochotona princeps]            29         7          Glires          Rodents and ... 314147     242    242   100%  1e-79 85.03  147        XP_004590017.2   
+hemoglobin subunit delta-like [Dipodomys spectabilis]             3          3          Dipodomys       kangaroo rats   10016      241    241   100%  2e-79 78.23  147        XP_042544957.1   
+RecName: Full=Hemoglobin subunit beta [Tamias merriami]           1          1          Tamias merriami Merriam's ch... 123787     241    241   99%   2e-79 85.62  146        B3EWC8.1         
+hemoglobin subunit epsilon [Papio anubis]                         18         17         Simiiformes     primates        314293     241    241   100%  2e-79 74.83  147        NP_001162322.1   
+hemoglobin subunit beta-1-like [Apodemus sylvaticus]              1          1          Apodemus syl... European woo... 10129      241    241   100%  2e-79 76.87  147        XP_052011964.1   
+RecName: Full=Hemoglobin subunit epsilon; AltName:...             1          1          Propithecus ... white sifaka    34825      241    241   100%  2e-79 74.83  147        Q95238.3         
+Hemoglobin subunit epsilon [Saguinus oedipus]                     1          1          Saguinus oed... cotton-top t... 9490       242    242   100%  2e-79 76.19  169        KAK2100851.1     
+hemoglobin subunit beta isoform 2 [Muscardinus avellanarius]      2          1          Muscardinus ... hazel dormouse  39082      241    241   100%  3e-79 84.35  147        XP_080558934.1   
+hypothetical protein E2I00_016290 [Balaenoptera physalus]         1          1          Balaenoptera... Fin whale       9770       248    402   100%  3e-79 77.93  336        KAB0388602.1     
+hemoglobin subunit epsilon [Oryctolagus cuniculus]                2          2          Leporidae       rabbits and ... 9979       241    241   100%  3e-79 75.51  147        NP_001164975.1   
+TPA: globin B2 [Oryctolagus cuniculus]                            1          1          Oryctolagus ... rabbit          9986       243    243   100%  3e-79 75.51  189        SAI82234.1       
+hemoglobin subunit epsilon [Pongo pygmaeus]                       2          2          Hominoidea      apes            314295     243    243   100%  3e-79 76.19  192        XP_054297301.1   
+hemoglobin subunit epsilon [Pan troglodytes]                      7          6          Catarrhini      primates        9526       240    240   100%  5e-79 75.51  147        NP_001129304.1   
+RecName: Full=Hemoglobin subunit epsilon; AltName:...             8          8          Eutheria        placentals      9347       240    240   100%  5e-79 74.83  147        P08223.2         
+hemoglobin subunit theta isoform 3-T3 [Ctenodactylus gundi]       2          2          Rodentia        rodents         9989       240    240   100%  6e-79 75.51  147        KAM5247591.1     
+PREDICTED: hemoglobin subunit beta [Galeopterus variegatus]       2          2          Cynocephalidae  flying lemurs   30657      240    240   100%  6e-79 85.03  147        XP_008569536.1   
+PREDICTED: hemoglobin subunit theta [Dipodomys ordii]             5          5          Castorimorpha   beavers and ... 1963757    240    240   100%  8e-79 74.83  147        XP_012869643.1   
+hemoglobin subunit beta [Kogia breviceps]                         12         8          Cetacea         whales & dol... 9721       240    240   100%  8e-79 84.35  147        XP_058925545.1   
+hemoglobin subunit epsilon isoform 4-T4 [Capra hircus]            1          1          Capra hircus    goat            9925       240    240   100%  9e-79 74.83  147        YFO35200.1       
+hemoglobin subunit delta-B [Pseudosoriculus fumidus]              1          1          Pseudosoricu... Taiwan brown... 3371150    239    239   100%  1e-78 83.67  147        AFH54892.1       
+hemoglobin subunit beta-like [Mesocricetus auratus]               2          1          Mesocricetus... golden hamster  10036      239    239   100%  1e-78 75.51  147        XP_040613328.1   
+
+
+Alignments:
+
+>Hb Monza protein [Homo sapiens]
+Sequence ID: XEF57200.1 Length: 170
+Range 1: 1 to 170
+
+Score:288 bits(737), Expect:2e-97, 
+Method:Compositional matrix adjust., 
+Identities:147/170(86%), Positives:147/170(86%), Gaps:23/170(13%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDN-----------------------LKGTFATLSELHCDKL  97
+            VKAHGKKVLGAFSDGLAHLDN                       LKGTFATLSELHCDKL
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNPKVKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKL  120
+
+Query  98   HVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH  147
+            HVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  HVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH  170
+
+
+
+
+>beta-globin [Homo sapiens]
+Sequence ID: AAA35597.1 Length: 147
+Range 1: 1 to 147
+
+Score:277 bits(708), Expect:2e-93, 
+Method:Compositional matrix adjust., 
+Identities:137/147(93%), Positives:137/147(93%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH TP EKSAVTALWGKVNVDE GGEALG LLVVYPWTQRF  SFGDL TP AVMGNPK
+Sbjct  1    MVHXTPVEKSAVTALWGKVNVDEXGGEALGXLLVVYPWTQRFXXSFGDLXTPXAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNV VCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVXVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPV AAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVXAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta-like [Canis lupus familiaris]
+Sequence ID: NP_001257812.1 Length: 147
+Range 1: 1 to 147
+
+Score:275 bits(702), Expect:1e-92, 
+Method:Compositional matrix adjust., 
+Identities:132/147(90%), Positives:138/147(93%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEKS V+ LWGKVNVDEVGGEALGRLL+VYPWTQRFF+SFGDLSTPDAVM N K
+Sbjct  1    MVHLTAEEKSLVSGLWGKVNVDEVGGEALGRLLIVYPWTQRFFDSFGDLSTPDAVMSNAK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +FSDGL +LDNLKGTFA LSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLNSFSDGLKNLDNLKGTFAKLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit delta [Ailuropoda melanoleuca]
+Sequence ID: NP_001291814.1 Length: 147
+Range 1: 1 to 147
+
+Score:273 bits(697), Expect:7e-92, 
+Method:Compositional matrix adjust., 
+Identities:132/147(90%), Positives:138/147(93%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AVT LW KVNVDEVGGEALGRLLVVYPWTQRFF+SFGDLSTPDAVM NPK
+Sbjct  1    MVHLTGEEKAAVTGLWSKVNVDEVGGEALGRLLVVYPWTQRFFDSFGDLSTPDAVMNNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +FS+GL +LDNLKGTF  LSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLNSFSEGLKNLDNLKGTFVKLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta-like [Ailuropoda melanoleuca]
+Sequence ID: NP_001291812.1 Length: 147
+Range 1: 1 to 147
+
+Score:273 bits(697), Expect:8e-92, 
+Method:Compositional matrix adjust., 
+Identities:132/147(90%), Positives:138/147(93%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AVT LW KVNVDEVGGEALGRLLVVYPWTQRFF+SFGDLSTPDAVM NPK
+Sbjct  1    MVHLTGEEKAAVTGLWSKVNVDEVGGEALGRLLVVYPWTQRFFDSFGDLSTPDAVMNNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +FS+GL +LDNLKGTFA LSELHCDKLHVDPENF+LL NVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLNSFSEGLKNLDNLKGTFAKLSELHCDKLHVDPENFKLLSNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Rhynchonycteris naso]
+Sequence ID: KAM8815943.1 Length: 147
+Range 1: 1 to 147
+
+Score:271 bits(694), Expect:3e-91, 
+Method:Compositional matrix adjust., 
+Identities:131/147(89%), Positives:136/147(92%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT +EKSAVT+LWGKVNVDEVGGEALGRLLVVYPWTQRFF+SFGDLSTP AVMGN K
+Sbjct  1    MVHLTADEKSAVTSLWGKVNVDEVGGEALGRLLVVYPWTQRFFDSFGDLSTPSAVMGNAK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +FSDGL +LDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLA HFG
+Sbjct  61   VKAHGKKVLNSFSDGLKNLDNLKGTFAKLSELHCDKLHVDPENFRLLGNVLVCVLARHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKV  GVA ALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVAVGVATALAHKYH  147
+
+
+
+
+>hypothetical protein PANDA_015769 [Ailuropoda melanoleuca]
+Sequence ID: EFB18430.1 Length: 258
+Range 1: 112 to 258
+
+Score:275 bits(704), Expect:3e-91, 
+Method:Compositional matrix adjust., 
+Identities:133/147(90%), Positives:139/147(94%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AVT LW KVNVDEVGGEALGRLLVVYPWTQRFF+SFGDLSTPDAVM NPK
+Sbjct  112  MVHLTGEEKAAVTGLWSKVNVDEVGGEALGRLLVVYPWTQRFFDSFGDLSTPDAVMNNPK  171
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +FS+GL +LDNLKGTFA LSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  172  VKAHGKKVLNSFSEGLKNLDNLKGTFAKLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  231
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  232  KEFTPQVQAAYQKVVAGVANALAHKYH  258
+
+
+
+
+Range 2: 1 to 105
+
+Score:170 bits(430), Expect:1e-49, 
+Method:Compositional matrix adjust., 
+Identities:77/105(73%), Positives:91/105(86%), Gaps:0/105(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+AV +LW +VNV+ VGGE LGRLLVVYPWTQRFF+SFG+LS+  A+MGNPK
+Sbjct  1    MVHFTAEEKAAVVSLWARVNVELVGGEVLGRLLVVYPWTQRFFDSFGNLSSESAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFR  105
+            VKAHGKKVL +F + + H+D+LK TFA LSELHCDKLHVDPENF+
+Sbjct  61   VKAHGKKVLTSFGNAVKHMDDLKDTFAELSELHCDKLHVDPENFK  105
+
+
+
+
+>TPA: globin A2 [Pteropus vampyrus]
+Sequence ID: SAI82279.1 Length: 193
+Range 1: 47 to 193
+
+Score:272 bits(695), Expect:8e-91, 
+Method:Compositional matrix adjust., 
+Identities:130/147(88%), Positives:136/147(92%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL+ EEK+AVT LWGKV VDEVGGEALGRLLVVYPWTQRFF+SFGDLS+  AVMGNPK
+Sbjct  47   MVHLSGEEKAAVTGLWGKVKVDEVGGEALGRLLVVYPWTQRFFDSFGDLSSASAVMGNPK  106
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +FS+GL HLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLA HFG
+Sbjct  107  VKAHGKKVLDSFSEGLQHLDNLKGTFAKLSELHCDKLHVDPENFRLLGNVLVCVLARHFG  166
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVA ALAHKYH
+Sbjct  167  KEFTPQVQAAYQKVVAGVATALAHKYH  193
+
+
+
+
+>PREDICTED: LOW QUALITY PROTEIN: hemoglobin subunit delta-like [Mandrillus leucophaeus]
+Sequence ID: XP_011830554.1 Length: 147
+Range 1: 1 to 147
+
+Score:270 bits(690), Expect:9e-91, 
+Method:Compositional matrix adjust., 
+Identities:132/147(90%), Positives:138/147(93%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEK+ V+ALWGKVNVD VGGEALGRLLVV+PWTQRFFESFGDLS+P AVMGNPK
+Sbjct  1    MVHLTPEEKTVVSALWGKVNVDAVGGEALGRLLVVHPWTQRFFESFGDLSSPAAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLG FSDGLAHLDNLKGTF+ LSELHCDKLHVDP NFRLLGNVLVCVLAH+F 
+Sbjct  61   VKAHGKKVLGVFSDGLAHLDNLKGTFSQLSELHCDKLHVDPGNFRLLGNVLVCVLAHNFD  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFT  VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTLQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin beta-like protein, partial [Apibacter sp. B3889]
+Sequence ID: WP_221411036.1 Length: 162
+Range 1: 16 to 162
+
+Score:269 bits(688), Expect:4e-90, 
+Method:Compositional matrix adjust., 
+Identities:129/147(88%), Positives:136/147(92%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL+ EEKSAV ALWGKV VDEVGGEALGRLLVVYPWTQRFF++FGDLS+  A+MGNPK
+Sbjct  16   MVHLSGEEKSAVAALWGKVKVDEVGGEALGRLLVVYPWTQRFFDAFGDLSSASAIMGNPK  75
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +FS+GL HLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLA HFG
+Sbjct  76   VKAHGKKVLDSFSEGLQHLDNLKGTFAKLSELHCDKLHVDPENFRLLGNVLVCVLARHFG  135
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVA ALAHKYH
+Sbjct  136  KEFTPQVQAAYQKVVAGVATALAHKYH  162
+
+
+
+
+>hemoglobin subunit beta isoform X3 [Neomonachus schauinslandi]
+Sequence ID: XP_044775197.1 Length: 147
+Range 1: 1 to 147
+
+Score:267 bits(682), Expect:1e-89, 
+Method:Compositional matrix adjust., 
+Identities:127/147(86%), Positives:136/147(92%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEKSAVTALW KV VDEVGGEALGRLLVVYPWTQRFF+SFGDLS+P+A+M NPK
+Sbjct  1    MVHLTAEEKSAVTALWSKVKVDEVGGEALGRLLVVYPWTQRFFDSFGDLSSPNAIMSNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +FSDGL +LDNLKGTFA LSELHCD+LHVDPENF+LLGNVLVCVLA HFG
+Sbjct  61   VKAHGKKVLNSFSDGLKNLDNLKGTFAKLSELHCDQLHVDPENFKLLGNVLVCVLARHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQ A+QKVV GVANALAHKYH
+Sbjct  121  KEFTPQVQGAFQKVVTGVANALAHKYH  147
+
+
+
+
+>Hemoglobin subunit beta [Pteropus pselaphon]
+Sequence ID: GAB9666058.1 Length: 152
+Range 1: 1 to 152
+
+Score:265 bits(676), Expect:1e-88, 
+Method:Compositional matrix adjust., 
+Identities:131/152(86%), Positives:137/152(90%), Gaps:5/152(3%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL+ EEK+AVT LWGKV VDEVGGEALGRLLVVYPWTQRFF+SFGDLS+  AVMGNPK
+Sbjct  1    MVHLSGEEKAAVTGLWGKVKVDEVGGEALGRLLVVYPWTQRFFDSFGDLSSASAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFR-----LLGNVLVCVL  115
+            VKAHGKKVL +FS+GL HLDNLKGTFA LSELHCDKLHVDPENFR     LLGNVLVCVL
+Sbjct  61   VKAHGKKVLDSFSEGLQHLDNLKGTFAKLSELHCDKLHVDPENFRNNSDTLLGNVLVCVL  120
+
+Query  116  AHHFGKEFTPPVQAAYQKVVAGVANALAHKYH  147
+            A HFGKEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  ARHFGKEFTPQVQAAYQKVVAGVANALAHKYH  152
+
+
+
+
+>Hemoglobin subunit beta [Pteropus alecto]
+Sequence ID: ELK09417.1 Length: 363
+Range 1: 217 to 363
+
+Score:272 bits(695), Expect:2e-88, 
+Method:Compositional matrix adjust., 
+Identities:131/147(89%), Positives:137/147(93%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL+ EEK+AVT LWGKV VDEVGGEALGRLLVVYPWTQRFF+SFGDLS+  AVMGNPK
+Sbjct  217  MVHLSGEEKAAVTGLWGKVKVDEVGGEALGRLLVVYPWTQRFFDSFGDLSSASAVMGNPK  276
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +FS+GL HLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLA HFG
+Sbjct  277  VKAHGKKVLDSFSEGLQHLDNLKGTFAKLSELHCDKLHVDPENFRLLGNVLVCVLARHFG  336
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  337  KEFTPQVQAAYQKVVAGVANALAHKYH  363
+
+
+
+
+Range 2: 1 to 133
+
+Score:245 bits(626), Expect:5e-78, 
+Method:Compositional matrix adjust., 
+Identities:117/133(88%), Positives:123/133(92%), Gaps:0/133(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL+ EEK+AVT LWGKV VDEVGGEALGRLLVVYPWTQRFF+SFGDLS+  AVMGNPK
+Sbjct  1    MVHLSGEEKAAVTGLWGKVKVDEVGGEALGRLLVVYPWTQRFFDSFGDLSSASAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +FS+GL HLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLA HFG
+Sbjct  61   VKAHGKKVLDSFSEGLQHLDNLKGTFAKLSELHCDKLHVDPENFRLLGNVLVCVLARHFG  120
+
+Query  121  KEFTPPVQAAYQK  133
+            KEFTP VQAAYQK
+Sbjct  121  KEFTPQVQAAYQK  133
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Lyroderma lyra]
+Sequence ID: P11752.1 Length: 146
+Range 1: 1 to 146
+
+Score:264 bits(674), Expect:2e-88, 
+Method:Compositional matrix adjust., 
+Identities:126/146(86%), Positives:135/146(92%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLT EEK+AV  LWGKVNV+EVGGEALGRLLVVYPWTQRFFESFGDLS+P A+MGNPKV
+Sbjct  1    VHLTNEEKTAVIGLWGKVNVEEVGGEALGRLLVVYPWTQRFFESFGDLSSPSAIMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVL +FS+GL +LDNLKGTFA LSELHCDKLHVDPENFRLLG +L+CVLA HFGK
+Sbjct  61   KAHGKKVLNSFSEGLKNLDNLKGTFAKLSELHCDKLHVDPENFRLLGYILLCVLARHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTP VQAAYQKVVAGVA ALAHKYH
+Sbjct  121  EFTPQVQAAYQKVVAGVATALAHKYH  146
+
+
+
+
+>beta-globin [Homo sapiens]
+Sequence ID: AAA35952.1 Length: 175
+Range 1: 1 to 128
+
+Score:263 bits(673), Expect:1e-87, 
+Method:Compositional matrix adjust., 
+Identities:128/128(100%), Positives:128/128(100%), Gaps:0/128(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQ  128
+            KEFTPPVQ
+Sbjct  121  KEFTPPVQ  128
+
+
+
+
+>hemoglobin subunit beta [Tamandua tetradactyla]
+Sequence ID: XP_076969900.1 Length: 147
+Range 1: 1 to 147
+
+Score:261 bits(667), Expect:3e-87, 
+Method:Compositional matrix adjust., 
+Identities:127/147(86%), Positives:134/147(91%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AV ALWGKVNV+E GGEALGRLLVVYPWTQRFF++FGDLSTP AV GN K
+Sbjct  1    MVHLTAEEKAAVGALWGKVNVEEFGGEALGRLLVVYPWTQRFFDNFGDLSTPAAVFGNAK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL AFS+G+ HLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLV VLA HFG
+Sbjct  61   VKAHGKKVLTAFSEGMKHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVIVLARHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP +QAAYQKV AGVANALAHKYH
+Sbjct  121  KEFTPELQAAYQKVTAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Rhinolophus yonghoiseni]
+Sequence ID: KAN3658820.1 Length: 204
+Range 1: 58 to 204
+
+Score:263 bits(671), Expect:5e-87, 
+Method:Compositional matrix adjust., 
+Identities:126/147(86%), Positives:134/147(91%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK  VT LWGKVNVDE+GGEALGRLLVVYPWTQRFF+SFGDLS+  AVMGNPK
+Sbjct  58   MVHLTGEEKGYVTGLWGKVNVDEIGGEALGRLLVVYPWTQRFFDSFGDLSSASAVMGNPK  117
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +FS+GL +LDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLA +FG
+Sbjct  118  VKAHGKKVLDSFSEGLKNLDNLKGTFAKLSELHCDKLHVDPENFRLLGNVLVCVLARNFG  177
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTP VQAAYQKVV GVA ALAHKYH
+Sbjct  178  KDFTPQVQAAYQKVVVGVATALAHKYH  204
+
+
+
+
+>hemoglobin beta [Tarsius sp.]
+Sequence ID: prf||765952B Length: 146
+Range 1: 1 to 146
+
+Score:259 bits(663), Expect:1e-86, 
+Method:Compositional matrix adjust., 
+Identities:124/146(85%), Positives:139/146(95%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLT +EK+AVTALWGKV+V++VGGEALGRLLVVYPWT+RFF+SFGDLSTP AVMG+ KV
+Sbjct  1    VHLTADEKAAVTALWGKVDVEDVGGEALGRLLVVYPWTERFFDSFGDLSTPAAVMGDAKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVL AFS+G+AHLD+LKGTFA LSELHCDKLHVDPE+FRLLG+VLVCVLAHHFGK
+Sbjct  61   KAHGKKVLNAFSEGMAHLDDLKGTFAKLSELHCDKLHVDPEDFRLLGDVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTP V+AAY+KVVAGVA ALAHKYH
+Sbjct  121  EFTPQVEAAYEKVVAGVATALAHKYH  146
+
+
+
+
+>hemoglobin subunit beta [Sorex araneus]
+Sequence ID: XP_004618299.1 Length: 147
+Range 1: 1 to 147
+
+Score:259 bits(662), Expect:2e-86, 
+Method:Compositional matrix adjust., 
+Identities:124/147(84%), Positives:133/147(90%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL+ EEK  VT LWGKVNVDEVGGEALGRLLVVYPWTQRFF+SFGDLS+  A+MGNPK
+Sbjct  1    MVHLSGEEKGVVTGLWGKVNVDEVGGEALGRLLVVYPWTQRFFDSFGDLSSASAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +  DG+ +LDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLA HFG
+Sbjct  61   VKAHGKKVLQSLGDGINNLDNLKGTFAKLSELHCDKLHVDPENFRLLGNVLVCVLARHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA+QK+VAGVA ALAHKYH
+Sbjct  121  KEFTPSVQAAFQKMVAGVAAALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Tamiasciurus hudsonicus]
+Sequence ID: KAO3035222.1 Length: 147
+Range 1: 1 to 147
+
+Score:258 bits(660), Expect:3e-86, 
+Method:Compositional matrix adjust., 
+Identities:123/147(84%), Positives:135/147(91%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL+ EEK+A+  LWGKVN DEVGGEALGRLLVVYPWTQRFF+SFGDLS+  AVMGNPK
+Sbjct  1    MVHLSGEEKTAIATLWGKVNADEVGGEALGRLLVVYPWTQRFFDSFGDLSSAPAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKV+ AFS+GL HLD+LKGTF++LSELHCDKLHVDPENFRLLGN +V VLAHH G
+Sbjct  61   VKAHGKKVIDAFSNGLKHLDDLKGTFSSLSELHCDKLHVDPENFRLLGNEIVIVLAHHLG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA+QKVVAGVANALAHKYH
+Sbjct  121  KEFTPKVQAAFQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Octodon degus]
+Sequence ID: XP_004642055.1 Length: 147
+Range 1: 1 to 147
+
+Score:258 bits(659), Expect:4e-86, 
+Method:Compositional matrix adjust., 
+Identities:123/147(84%), Positives:134/147(91%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AVT LW KVNV+E+GGEALGRLLVVYPWTQRFF+SFGDLS+  A+MGNPK
+Sbjct  1    MVHLTGEEKAAVTGLWAKVNVEEIGGEALGRLLVVYPWTQRFFDSFGDLSSASAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHG KVL +FS+GL HLDNLKGTFA LSELHCDKLHVDPENFRLLGN++V  LAHH G
+Sbjct  61   VKAHGAKVLHSFSEGLNHLDNLKGTFAKLSELHCDKLHVDPENFRLLGNMIVIALAHHHG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+             EFTPPVQAA+QKVVAGVANALAHKYH
+Sbjct  121  AEFTPPVQAAFQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Procyon lotor]
+Sequence ID: GAC2893078.1 Length: 147
+Range 1: 1 to 147
+
+Score:258 bits(659), Expect:6e-86, 
+Method:Compositional matrix adjust., 
+Identities:120/147(82%), Positives:134/147(91%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT +EK+A+T LWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+ DA+MGNPK
+Sbjct  1    MVHLTADEKAAITPLWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSADAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKV+ +   GL +LDNLKGTFA LSELHCDKLHVDPENF+LLGN +VCVLA HFG
+Sbjct  61   VKAHGKKVMNSLISGLKNLDNLKGTFAKLSELHCDKLHVDPENFKLLGNTIVCVLARHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTP VQA +QKV+AGVANA+AHKYH
+Sbjct  121  KKFTPQVQAVFQKVLAGVANAMAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Ctenodactylus gundi]
+Sequence ID: P20855.1 Length: 146
+Range 1: 1 to 146
+
+Score:257 bits(657), Expect:9e-86, 
+Method:Compositional matrix adjust., 
+Identities:123/146(84%), Positives:134/146(91%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHL+ EEK+AVT LWGKVNV+EVGGEALGRLLVVYPWTQRFFESFGDLS+  AVMGNPKV
+Sbjct  1    VHLSAEEKAAVTGLWGKVNVEEVGGEALGRLLVVYPWTQRFFESFGDLSSAAAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVL +FS+GL+HLDNLKGTFA LSELHCDKLHVDPENFRLLGN++V  LAHH+G 
+Sbjct  61   KAHGKKVLTSFSEGLSHLDNLKGTFAKLSELHCDKLHVDPENFRLLGNMIVITLAHHYGP  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EF P  QAA+QKVVAGVANALAHKYH
+Sbjct  121  EFGPQTQAAFQKVVAGVANALAHKYH  146
+
+
+
+
+>hemoglobin subunit beta [Sus scrofa]
+Sequence ID: NP_001138313.1 Length: 147
+Range 1: 1 to 147
+
+Score:257 bits(657), Expect:9e-86, 
+Method:Compositional matrix adjust., 
+Identities:125/147(85%), Positives:131/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL+ EEK AV  LWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS  DAVMGNPK
+Sbjct  1    MVHLSAEEKEAVLGLWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSNADAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +FSDGL HLDNLKGTFA LSELHCD+LHVDPENFRLLGNV+V VLA   G
+Sbjct  61   VKAHGKKVLQSFSDGLKHLDNLKGTFAKLSELHCDQLHVDPENFRLLGNVIVVVLARRLG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+             +F P VQAA+QKVVAGVANALAHKYH
+Sbjct  121  HDFNPNVQAAFQKVVAGVANALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Hippopotamus amphibius]
+Sequence ID: P19016.1 Length: 146
+Range 1: 1 to 146
+
+Score:257 bits(657), Expect:1e-85, 
+Method:Compositional matrix adjust., 
+Identities:125/146(86%), Positives:131/146(89%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLT EEK AV  LWGKVNV EVGGEALGRLLVVYPWTQRFFESFGDLS+ DAVM NPKV
+Sbjct  1    VHLTAEEKDAVLGLWGKVNVQEVGGEALGRLLVVYPWTQRFFESFGDLSSADAVMNNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVL +F+DGL HLDNLKGTFA LSELHCD+LHVDPENFRLLGN LV VLA  FGK
+Sbjct  61   KAHGKKVLDSFADGLKHLDNLKGTFAALSELHCDQLHVDPENFRLLGNELVVVLARTFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTP +QAAYQKVVAGVANALAH+YH
+Sbjct  121  EFTPELQAAYQKVVAGVANALAHRYH  146
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Paguma larvata]
+Sequence ID: P19646.1 Length: 146
+Range 1: 3 to 146
+
+Score:257 bits(657), Expect:1e-85, 
+Method:Compositional matrix adjust., 
+Identities:123/144(85%), Positives:132/144(91%), Gaps:0/144(0%)
+
+Query  4    LTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKA  63
+            LT EEK  V  LWGKVNVDEVGGEALGRLLVVYPWTQRFF+SFGDLS+ DA+M N KVKA
+Sbjct  3    LTAEEKGLVNGLWGKVNVDEVGGEALGRLLVVYPWTQRFFQSFGDLSSADAIMHNSKVKA  62
+
+Query  64   HGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEF  123
+            HGKKVL +FSDGL H+D+LKGTFA LSELHCDKLHVDPENF+LLGNVLVCVLAHHFGKEF
+Sbjct  63   HGKKVLNSFSDGLKHVDDLKGTFAKLSELHCDKLHVDPENFKLLGNVLVCVLAHHFGKEF  122
+
+Query  124  TPPVQAAYQKVVAGVANALAHKYH  147
+            TP VQAAYQKVVAGVA+ALAH+YH
+Sbjct  123  TPQVQAAYQKVVAGVASALAHRYH  146
+
+
+
+
+>hemoglobin subunit beta [Jaculus jaculus]
+Sequence ID: XP_004651012.1 Length: 147
+Range 1: 1 to 147
+
+Score:256 bits(654), Expect:3e-85, 
+Method:Compositional matrix adjust., 
+Identities:121/147(82%), Positives:133/147(90%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL  +EKS ++ LWGKVN DEVGGEALGRLLVVYPWTQRFF SFGDLS+  A+MGN K
+Sbjct  1    MVHLNADEKSMISTLWGKVNADEVGGEALGRLLVVYPWTQRFFGSFGDLSSASAIMGNAK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKV+ +FS+GL +LDNLKGTFA+LSELHCDKLHVDPENFRLLGNV+V VLAHH G
+Sbjct  61   VKAHGKKVIHSFSEGLKNLDNLKGTFASLSELHCDKLHVDPENFRLLGNVIVIVLAHHLG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA+QKVVAGVANALAHKYH
+Sbjct  121  KEFTPAVQAAFQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Choloepus didactylus]
+Sequence ID: XP_037696241.1 Length: 147
+Range 1: 1 to 147
+
+Score:256 bits(654), Expect:3e-85, 
+Method:Compositional matrix adjust., 
+Identities:123/147(84%), Positives:135/147(91%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT +EK+AV+ALWGKV+V++VGGEALGRLLVVYPWTQRFFE FGDLST DAV  NPK
+Sbjct  1    MVHLTDDEKAAVSALWGKVDVEQVGGEALGRLLVVYPWTQRFFEHFGDLSTADAVFSNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +FS+GL HLDNLK T+A LSELHCDKLHVDPENF+LLGNVLV VLAHHFG
+Sbjct  61   VKAHGKKVLTSFSEGLKHLDNLKDTYAHLSELHCDKLHVDPENFKLLGNVLVIVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFT P+QAAYQKVV GVANALAH+YH
+Sbjct  121  KEFTVPLQAAYQKVVTGVANALAHRYH  147
+
+
+
+
+>hemoglobin subunit epsilon isoform X2 [Acinonyx jubatus]
+Sequence ID: XP_053059579.1 Length: 147
+Range 1: 1 to 147
+
+Score:256 bits(653), Expect:4e-85, 
+Method:Compositional matrix adjust., 
+Identities:119/147(81%), Positives:133/147(90%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+A+T+LWGKVNV+E GGEALGRLLVVYPWTQRFF++FG+LS+  A+MGNPK
+Sbjct  1    MVHFTAEEKAAITSLWGKVNVEEAGGEALGRLLVVYPWTQRFFDNFGNLSSTSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + ++DNLKG FA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLTSFGDAIKNMDNLKGAFAKLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+             EF P VQAA+QKVVAGVANALAHKYH
+Sbjct  121  HEFNPQVQAAFQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin beta, partial [Callospermophilus lateralis]
+Sequence ID: AGU26656.1 Length: 147
+Range 1: 1 to 147
+
+Score:255 bits(652), Expect:5e-85, 
+Method:Compositional matrix adjust., 
+Identities:120/147(82%), Positives:134/147(91%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL+  EK+A+ A WGKVN DEVGGEALGRLLVVYPWTQRFF+SFGDLS+  AV+GNPK
+Sbjct  1    MVHLSDGEKAAINAAWGKVNADEVGGEALGRLLVVYPWTQRFFDSFGDLSSASAVIGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKV+ +FS+GL HLDNLKGTFA+LSELHCDKLHVDPENFRLLGNV+V VLAHH G
+Sbjct  61   VKAHGKKVIDSFSNGLKHLDNLKGTFASLSELHCDKLHVDPENFRLLGNVIVIVLAHHLG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTP VQAA+QKVV GVANAL+HKYH
+Sbjct  121  KDFTPQVQAAFQKVVTGVANALSHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Nannospalax ehrenbergi]
+Sequence ID: P02090.1 Length: 146
+Range 1: 1 to 146
+
+Score:255 bits(652), Expect:6e-85, 
+Method:Compositional matrix adjust., 
+Identities:120/146(82%), Positives:133/146(91%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLT  EK+AV+ LW KVNVDE+GGEALGRLLVVYPWTQRFF+SFGDLS+P AVM NPKV
+Sbjct  1    VHLTDAEKAAVSGLWSKVNVDEIGGEALGRLLVVYPWTQRFFDSFGDLSSPSAVMSNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVL +FS+GL HLDNLKGTF++LSELHCDKLHVDPENF+LLGNV+V VLAHH GK
+Sbjct  61   KAHGKKVLNSFSEGLKHLDNLKGTFSSLSELHCDKLHVDPENFKLLGNVIVVVLAHHLGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            +FTP  QAA+QKVVAGVA ALAHKYH
+Sbjct  121  DFTPAAQAAFQKVVAGVATALAHKYH  146
+
+
+
+
+>hemoglobin subunit beta [Heterocephalus glaber]
+Sequence ID: NP_001297213.1 Length: 147
+Range 1: 1 to 147
+
+Score:254 bits(649), Expect:2e-84, 
+Method:Compositional matrix adjust., 
+Identities:121/147(82%), Positives:133/147(90%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL+ EEK+AVT+LWGKVNV+E GGEALGRLLVVYPWTQRFFE FGDLS+P A+MGNPK
+Sbjct  1    MVHLSNEEKAAVTSLWGKVNVEETGGEALGRLLVVYPWTQRFFEHFGDLSSPSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHG KVL +FS+GL HLDNLKGTFA LSELHCDKLHVDPENFRLLGNV+V VLAHH G
+Sbjct  61   VKAHGAKVLASFSEGLNHLDNLKGTFAKLSELHCDKLHVDPENFRLLGNVIVIVLAHHHG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+             + TP VQAA+QKVVAGVA+AL HKYH
+Sbjct  121  HDLTPTVQAAFQKVVAGVAHALGHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Antrozous pallidus]
+Sequence ID: KAN7624650.1 Length: 147
+Range 1: 1 to 147
+
+Score:254 bits(648), Expect:3e-84, 
+Method:Compositional matrix adjust., 
+Identities:124/147(84%), Positives:130/147(88%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT +EKSAVT LWGKVNV+EVGGEALGRLLVVYPWTQRFFESFGDLS   AVMGN K
+Sbjct  1    MVHLTADEKSAVTGLWGKVNVEEVGGEALGRLLVVYPWTQRFFESFGDLSNAGAVMGNAK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL AFSDGL +LDNLKGTFA LSELHCDKLHVDPENFRLLGNVL+ VLA HFG
+Sbjct  61   VKAHGKKVLNAFSDGLKNLDNLKGTFAKLSELHCDKLHVDPENFRLLGNVLMIVLARHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEF PPV AA+QKV  GV+ AL HKYH
+Sbjct  121  KEFCPPVHAAFQKVALGVSTALGHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Lemur catta]
+Sequence ID: P02054.1 Length: 146
+Range 1: 3 to 146
+
+Score:253 bits(646), Expect:5e-84, 
+Method:Compositional matrix adjust., 
+Identities:121/144(84%), Positives:131/144(90%), Gaps:0/144(0%)
+
+Query  4    LTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKA  63
+            LTPEE   VT+LWGKVNV++VGGEALGRLLVVYPWTQRFFESFGDLS+PDA+MGNPKVKA
+Sbjct  3    LTPEENGHVTSLWGKVNVEKVGGEALGRLLVVYPWTQRFFESFGDLSSPDAIMGNPKVKA  62
+
+Query  64   HGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEF  123
+            HGKKVL AFS+GL HLDNLKGTFA LSELHC  LHVDPENF+LLGNVLV VLAHHFG +F
+Sbjct  63   HGKKVLSAFSEGLHHLDNLKGTFAQLSELHCVALHVDPENFKLLGNVLVIVLAHHFGNDF  122
+
+Query  124  TPPVQAAYQKVVAGVANALAHKYH  147
+            +P  QAA+QKVV GVANALAHKYH
+Sbjct  123  SPQTQAAFQKVVTGVANALAHKYH  146
+
+
+
+
+>hemoglobin subunit beta-1/2 isoform 1x [Oryctolagus cuniculus]
+Sequence ID: NP_001300972.1 Length: 170
+Range 1: 1 to 147
+
+Score:253 bits(647), Expect:9e-84, 
+Method:Compositional matrix adjust., 
+Identities:133/147(90%), Positives:138/147(93%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL+ EEKSAVTALWGKVNV+EVGGEALGRLLVVYPWTQRFFESFGDLS+  AVM NPK
+Sbjct  1    MVHLSSEEKSAVTALWGKVNVEEVGGEALGRLLVVYPWTQRFFESFGDLSSAHAVMSNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL AFS+GL HLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLV VL+HHFG
+Sbjct  61   VKAHGKKVLAAFSEGLNHLDNLKGTFAKLSELHCDKLHVDPENFRLLGNVLVVVLSHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>Hemoglobin subunit beta [Manis javanica]
+Sequence ID: KAI5929176.1 Length: 147
+Range 1: 1 to 147
+
+Score:252 bits(643), Expect:2e-83, 
+Method:Compositional matrix adjust., 
+Identities:119/147(81%), Positives:132/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH + EEK+A+T+LW KV+V+E GG+ALGRLLVVYPWT+RFF+SFGDLS+  A+M N K
+Sbjct  1    MVHFSGEEKAAITSLWSKVDVEEAGGQALGRLLVVYPWTRRFFDSFGDLSSAAAIMDNAK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F DGL +LDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLA HFG
+Sbjct  61   VKAHGKKVLNSFGDGLKNLDNLKGTFAHLSELHCDKLHVDPENFRLLGNVLVCVLARHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP  QAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPETQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta-1 [Rattus norvegicus]
+Sequence ID: NP_150237.1 Length: 147
+Range 1: 1 to 147
+
+Score:251 bits(642), Expect:2e-83, 
+Method:Compositional matrix adjust., 
+Identities:120/147(82%), Positives:132/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT  EK+AV  LWGKVN D+VGGEALGRLLVVYPWTQR+F+SFGDLS+  A+MGNPK
+Sbjct  1    MVHLTDAEKAAVNGLWGKVNPDDVGGEALGRLLVVYPWTQRYFDSFGDLSSASAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKV+ AF+DGL HLDNLKGTFA LSELHCDKLHVDPENFRLLGN++V VL HH G
+Sbjct  61   VKAHGKKVINAFNDGLKHLDNLKGTFAHLSELHCDKLHVDPENFRLLGNMIVIVLGHHLG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP  QAA+QKVVAGVA+ALAHKYH
+Sbjct  121  KEFTPCAQAAFQKVVAGVASALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Erinaceus europaeus]
+Sequence ID: XP_007533488.1 Length: 147
+Range 1: 1 to 147
+
+Score:251 bits(641), Expect:2e-83, 
+Method:Compositional matrix adjust., 
+Identities:120/147(82%), Positives:130/147(88%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+ VT LWGKV V+E GGEALGRLLVVYPWTQRFF+SFGDLS+ DAVMGNPK
+Sbjct  1    MVHLTAEEKALVTGLWGKVKVEEFGGEALGRLLVVYPWTQRFFDSFGDLSSADAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHG KVL +  DG+ +LDNLKGTF+ LSELHCDKLHVDPENFRLLGNVLVCVLA HFG
+Sbjct  61   VKAHGAKVLQSMGDGIKNLDNLKGTFSKLSELHCDKLHVDPENFRLLGNVLVCVLARHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTP  QAA+QKVV GVANALA KYH
+Sbjct  121  KDFTPAAQAAFQKVVVGVANALAAKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta [Sciurus carolinensis]
+Sequence ID: B3EWD2.1 Length: 146
+Range 1: 1 to 146
+
+Score:251 bits(641), Expect:3e-83, 
+Method:Compositional matrix adjust., 
+Identities:121/146(83%), Positives:133/146(91%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHL+ +EK+A+  LWGKVN DE+GGEALGRLLVVYPWTQRFF+SFGDLS+  AVMGNPKV
+Sbjct  1    VHLSADEKNALATLWGKVNPDELGGEALGRLLVVYPWTQRFFDSFGDLSSATAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVL +FSDGL HLDNLKGTF++LSELHCDKLHVDPENFRLLGN LV VLA H GK
+Sbjct  61   KAHGKKVLDSFSDGLKHLDNLKGTFSSLSELHCDKLHVDPENFRLLGNELVLVLALHLGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            +FTP VQAA+QKVVAGVANALAHKYH
+Sbjct  121  DFTPQVQAAFQKVVAGVANALAHKYH  146
+
+
+
+
+>hemoglobin subunit epsilon isoform 3-T3 [Lycaon pictus]
+Sequence ID: KAM8923719.1 Length: 147
+Range 1: 1 to 147
+
+Score:251 bits(640), Expect:4e-83, 
+Method:Compositional matrix adjust., 
+Identities:117/147(80%), Positives:132/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+AV +LW +VNV+ VGGE LGRLLVVYPWTQRFF++FG+LS+  A+MGNPK
+Sbjct  1    MVHFTAEEKAAVISLWARVNVELVGGEVLGRLLVVYPWTQRFFDNFGNLSSESAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F + + H+D+LK TFA LSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLTSFGNAIKHMDDLKDTFAELSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit epsilon-1 [Fukomys damarensis]
+Sequence ID: XP_010616265.1 Length: 147
+Range 1: 1 to 147
+
+Score:250 bits(639), Expect:6e-83, 
+Method:Compositional matrix adjust., 
+Identities:118/147(80%), Positives:133/147(90%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEKS V+ALWGKVNV+E+GGE LGRLLVVYPWTQRFF+SFG+LS+P A+MGNPK
+Sbjct  1    MVHFTSEEKSIVSALWGKVNVEEMGGETLGRLLVVYPWTQRFFDSFGNLSSPSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F + + +LDNLKGTFA LSELHCDKLHVDPENFRLLGNVLV VLA HFG
+Sbjct  61   VKAHGKKVLTSFGEAIKNLDNLKGTFAKLSELHCDKLHVDPENFRLLGNVLVIVLATHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQ+A+QK+V+GVA ALAHKYH
+Sbjct  121  KEFTPDVQSAWQKLVSGVAIALAHKYH  147
+
+
+
+
+>beta-globin [Sigmodon hispidus]
+Sequence ID: KAL1774471.1 Length: 147
+Range 1: 1 to 147
+
+Score:250 bits(638), Expect:7e-83, 
+Method:Compositional matrix adjust., 
+Identities:118/147(80%), Positives:129/147(87%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT  EK  VT LWGKVN D++GGEAL RLL+VYPWTQRFFESFGDLS+P AVM NPK
+Sbjct  1    MVHLTDAEKDLVTGLWGKVNPDQIGGEALARLLIVYPWTQRFFESFGDLSSPSAVMSNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            V AHGKKV+ AFSDGL HLDNLKGTFA+LSELHCDKLHVDPENFRLLGN++V  +AHH  
+Sbjct  61   VLAHGKKVINAFSDGLKHLDNLKGTFASLSELHCDKLHVDPENFRLLGNMIVIEMAHHLS  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTP  QAAYQKVVAGVA+ALAHKYH
+Sbjct  121  KDFTPCAQAAYQKVVAGVASALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta-2 [Mus musculus]
+Sequence ID: NP_058652.1 Length: 147
+Range 1: 1 to 147
+
+Score:249 bits(636), Expect:2e-82, 
+Method:Compositional matrix adjust., 
+Identities:118/147(80%), Positives:131/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT  EKSAV+ LW KVN DEVGGEALGRLLVVYPWTQR+F+SFGDLS+  A+MGNPK
+Sbjct  1    MVHLTDAEKSAVSCLWAKVNPDEVGGEALGRLLVVYPWTQRYFDSFGDLSSASAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKV+ AF++GL +LDNLKGTFA+LSELHCDKLHVDPENFRLLGN +V VL HH G
+Sbjct  61   VKAHGKKVITAFNEGLKNLDNLKGTFASLSELHCDKLHVDPENFRLLGNAIVIVLGHHLG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTP  QAA+QKVVAGVA ALAHKYH
+Sbjct  121  KDFTPAAQAAFQKVVAGVATALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Tupaia glis]
+Sequence ID: P02052.1 Length: 146
+Range 1: 1 to 146
+
+Score:249 bits(635), Expect:3e-82, 
+Method:Compositional matrix adjust., 
+Identities:120/146(82%), Positives:134/146(91%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHL+ EEK+AVT LWGKV++++VGG++LG LL+VYPWTQRFF+SFGDLS+P AVM NPKV
+Sbjct  1    VHLSGEEKAAVTGLWGKVDLEKVGGQSLGSLLIVYPWTQRFFDSFGDLSSPSAVMSNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVL +FSDGL HLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLV VLA +FG 
+Sbjct  61   KAHGKKVLTSFSDGLNHLDNLKGTFAKLSELHCDKLHVDPENFRLLGNVLVRVLACNFGP  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTP VQAA+QKVVAGVANALAHKYH
+Sbjct  121  EFTPQVQAAFQKVVAGVANALAHKYH  146
+
+
+
+
+>hemoglobin subunit epsilon [Erinaceus europaeus]
+Sequence ID: XP_007533489.1 Length: 147
+Range 1: 1 to 147
+
+Score:249 bits(635), Expect:3e-82, 
+Method:Compositional matrix adjust., 
+Identities:114/147(78%), Positives:132/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+A+T LW KVNV+E GGEALGRLLVVYPWTQRFF++FG+LS+P A+MGNPK
+Sbjct  1    MVHLTTEEKAAITGLWAKVNVEETGGEALGRLLVVYPWTQRFFDTFGNLSSPSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + ++DNLK TFA LSELHCDKLHVDPENFRLLGNV+V VLA HFG
+Sbjct  61   VKAHGKKVLTSFEDAIKNMDNLKDTFAKLSELHCDKLHVDPENFRLLGNVMVIVLASHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTP VQAA+QK+V+GVA AL+HKYH
+Sbjct  121  KDFTPQVQAAWQKLVSGVATALSHKYH  147
+
+
+
+
+>hemoglobin subunit epsilon [Sus scrofa]
+Sequence ID: NP_999612.1 Length: 147
+Range 1: 1 to 147
+
+Score:248 bits(634), Expect:4e-82, 
+Method:Compositional matrix adjust., 
+Identities:114/147(78%), Positives:131/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEKS +T LWGKVNV+E GG+A+GRLLVVYPWTQRFF+SFG++S+P A+MGNPK
+Sbjct  1    MVHFTAEEKSVITGLWGKVNVEETGGQAVGRLLVVYPWTQRFFDSFGNMSSPSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL AF D + ++DNLKGTFA LSELHCDKLHVDPENFRLLGN++V +LA HFG
+Sbjct  61   VKAHGKKVLTAFGDAVKNMDNLKGTFAKLSELHCDKLHVDPENFRLLGNMIVIILASHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+             EFTP VQAA+QK+VAGVA ALAHKYH
+Sbjct  121  GEFTPEVQAAWQKLVAGVATALAHKYH  147
+
+
+
+
+>Hemoglobin Subunit Beta [Manis pentadactyla]
+Sequence ID: KAI5208935.1 Length: 483
+Range 1: 337 to 483
+
+Score:259 bits(663), Expect:4e-82, 
+Method:Compositional matrix adjust., 
+Identities:125/147(85%), Positives:133/147(90%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AVT+LWGKV VDEVGGEALGRLLVVYPWT+RFF+SFGDLS+  A+MGN K
+Sbjct  337  MVHLTAEEKAAVTSLWGKVKVDEVGGEALGRLLVVYPWTRRFFDSFGDLSSASAIMGNAK  396
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            V AHGKKVL +F DGL +LDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLA HFG
+Sbjct  397  VMAHGKKVLNSFGDGLKNLDNLKGTFAHLSELHCDKLHVDPENFRLLGNVLVCVLARHFG  456
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP  QAAYQKVVAGVA ALAHKYH
+Sbjct  457  KEFTPETQAAYQKVVAGVATALAHKYH  483
+
+
+
+
+Range 2: 21 to 165
+
+Score:225 bits(573), Expect:1e-68, 
+Method:Compositional matrix adjust., 
+Identities:104/145(72%), Positives:125/145(86%), Gaps:0/145(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+A+T+LW K+NV+  GGEALGRLLVVYPWTQRFF++FG+LS+  AVMGNPK
+Sbjct  21   MVHFTAEEKAAITSLWAKLNVEVAGGEALGRLLVVYPWTQRFFDNFGNLSSDSAVMGNPK  80
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F + + H+D++KGTFA LSELHCDKLHVDPENFRLLGN+++ VLA HF 
+Sbjct  81   VKAHGKKVLTSFGNAVKHMDDIKGTFAKLSELHCDKLHVDPENFRLLGNMILIVLATHFR  140
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHK  145
+            KEFTP  QAA+QK+   VANALAH+
+Sbjct  141  KEFTPQKQAAWQKLTMAVANALAHR  165
+
+
+
+
+Range 3: 199 to 330
+
+Score:111 bits(277), Expect:3e-25, 
+Method:Compositional matrix adjust., 
+Identities:68/160(43%), Positives:77/160(48%), Gaps:59/160(36%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHL+ EEK+A TALW K ++  VG E L RLLVVYPWT RFFE+FGDLS   A+MGN K 
+Sbjct  199  VHLSAEEKAAATALWDKRDLASVGAEPLVRLLVVYPWTWRFFEAFGDLSNASAIMGNTK-  257
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRL---------------  106
+                                       LSE+HCD+LH DPENFR                
+Sbjct  258  ---------------------------LSEMHCDQLHADPENFRCGQKKVIAGSISHAKL  290
+
+Query  107  ----------------LGNVLVCVLAHHFGKEFTPPVQAA  130
+                             GNVLV V A H GK+F P V AA
+Sbjct  291  GFSVNPVCMLIYPFCTPGNVLVYVWACHLGKKFIPEVVAA  330
+
+
+
+
+>hemoglobin subunit epsilon [Carlito syrichta]
+Sequence ID: XP_008050888.1 Length: 147
+Range 1: 1 to 147
+
+Score:248 bits(632), Expect:8e-82, 
+Method:Compositional matrix adjust., 
+Identities:115/147(78%), Positives:132/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEKS+VT+LWGK+NVDE GGEALGRLLVVYPWTQRFF++FG+LS+  A+MGNPK
+Sbjct  1    MVHLTAEEKSSVTSLWGKMNVDEAGGEALGRLLVVYPWTQRFFDNFGNLSSSSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + ++DNLKG FA LSELHCDKLHVDPENFRLLGNVLV +LA HFG
+Sbjct  61   VKAHGKKVLTSFGDAIKNMDNLKGAFAKLSELHCDKLHVDPENFRLLGNVLVIILATHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTP VQ A+QK+V+GVA ALAHKYH
+Sbjct  121  KDFTPEVQVAWQKLVSGVAIALAHKYH  147
+
+
+
+
+>hemoglobin, beta [Condylura cristata]
+Sequence ID: NP_001266192.1 Length: 147
+Range 1: 1 to 147
+
+Score:247 bits(631), Expect:9e-82, 
+Method:Compositional matrix adjust., 
+Identities:117/147(80%), Positives:130/147(88%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL+ EEK  VT++WGKVNVDEVGGEALGRLLVVYPWTQRFF+SFGDLS+  A+MGN K
+Sbjct  1    MVHLSGEEKGLVTSMWGKVNVDEVGGEALGRLLVVYPWTQRFFDSFGDLSSASAIMGNAK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKV  + +DG+ +LDNLKGT+A LSELHCDKLHVDPENFRLLGNVLVCVLA + G
+Sbjct  61   VKAHGKKVAHSITDGIKNLDNLKGTYAKLSELHCDKLHVDPENFRLLGNVLVCVLARNLG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP  QAA+QKVV GVA ALAHKYH
+Sbjct  121  KEFTPQAQAAFQKVVLGVATALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta-like [Mustela nigripes]
+Sequence ID: XP_059265584.1 Length: 147
+Range 1: 1 to 147
+
+Score:247 bits(631), Expect:9e-82, 
+Method:Compositional matrix adjust., 
+Identities:117/147(80%), Positives:132/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL+ EEK+AV++L GKV VD VGGEALGRLLVVYPWTQRFF+SFGDLS+PDA+M N K
+Sbjct  1    MVHLSAEEKAAVSSLQGKVKVDVVGGEALGRLLVVYPWTQRFFDSFGDLSSPDAIMNNGK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKV+ +  +GL +LDNLKG FA LSELHCDKLHVDPENF+LLGNV+VCVLA HFG
+Sbjct  61   VKAHGKKVVNSLINGLKNLDNLKGAFAKLSELHCDKLHVDPENFKLLGNVMVCVLARHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQA +QKV+AGVANALAHKYH
+Sbjct  121  KEFTPQVQAVFQKVLAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Psammomys obesus]
+Sequence ID: XP_055475096.1 Length: 147
+Range 1: 1 to 147
+
+Score:247 bits(631), Expect:9e-82, 
+Method:Compositional matrix adjust., 
+Identities:119/147(81%), Positives:127/147(86%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT  EK  VT LWGKVN DEVGG ALGRLLVVYPWTQRFFESFGDLST  AVM N K
+Sbjct  1    MVHLTDAEKGLVTGLWGKVNADEVGGHALGRLLVVYPWTQRFFESFGDLSTAAAVMSNAK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKV+ +FSDGL HLDNLKGTFA+LSELHCDKLHVDPENF+LLGN++V  +A H G
+Sbjct  61   VKAHGKKVITSFSDGLKHLDNLKGTFASLSELHCDKLHVDPENFKLLGNMIVIEMAQHLG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+             EFTP  QAA+QKVVAGVANALAHKYH
+Sbjct  121  SEFTPCAQAAFQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit epsilon [Pipistrellus hanaki]
+Sequence ID: XP_084750526.1 Length: 174
+Range 1: 28 to 174
+
+Score:248 bits(634), Expect:9e-82, 
+Method:Compositional matrix adjust., 
+Identities:114/147(78%), Positives:130/147(88%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+AVT +W KVNV+E GGE LGRLLVVYPWTQRFF++FG+LS+  A+MGNPK
+Sbjct  28   MVHFTAEEKTAVTNVWSKVNVEETGGEVLGRLLVVYPWTQRFFDNFGNLSSSSAIMGNPK  87
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + ++DNLKG FA LSELHCDKLHVDPENFRLLGNV+V VLA HFG
+Sbjct  88   VKAHGKKVLTSFGDAVKNMDNLKGAFAKLSELHCDKLHVDPENFRLLGNVMVIVLASHFG  147
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA+QK+VAGVANA+AHKYH
+Sbjct  148  KEFTPDVQAAWQKLVAGVANAMAHKYH  174
+
+
+
+
+>hemoglobin subunit epsilon isoform X1 [Choloepus didactylus]
+Sequence ID: XP_037696238.1 Length: 147
+Range 1: 1 to 147
+
+Score:247 bits(631), Expect:1e-81, 
+Method:Compositional matrix adjust., 
+Identities:115/147(78%), Positives:131/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH + EEK+ V +LWGKVNV+E GGEALGRLLVVYPWTQRFF++FG+LS+  A+MGNPK
+Sbjct  1    MVHFSAEEKATVASLWGKVNVEEAGGEALGRLLVVYPWTQRFFDNFGNLSSSSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + H+D+LKGTFA LSELHCDKLHVDPENFRLLGNV+V VLA HFG
+Sbjct  61   VKAHGKKVLTSFGDAIKHMDDLKGTFAHLSELHCDKLHVDPENFRLLGNVMVVVLASHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA+QK+V GVANALAHKYH
+Sbjct  121  KEFTPEVQAAWQKLVGGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit epsilon [Rhinolophus ferrumequinum]
+Sequence ID: XP_032974741.1 Length: 147
+Range 1: 1 to 147
+
+Score:247 bits(631), Expect:1e-81, 
+Method:Compositional matrix adjust., 
+Identities:114/147(78%), Positives:130/147(88%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+ +  +WGK+NV+E GGEALGRLLVVYPWTQRFF+SFG+LS+  A+MGNPK
+Sbjct  1    MVHFTGEEKAVIANMWGKMNVEEAGGEALGRLLVVYPWTQRFFDSFGNLSSSSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + ++DNLKGTFA LSELHCDKLHVDPENFRLLGNVLV +LA HFG
+Sbjct  61   VKAHGKKVLTSFGDAIKNMDNLKGTFAKLSELHCDKLHVDPENFRLLGNVLVIILASHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA+QK+VA VANALAHKYH
+Sbjct  121  KEFTPEVQAAWQKLVASVANALAHKYH  147
+
+
+
+
+>hypothetical protein MC885_013557 [Smutsia gigantea]
+Sequence ID: KAK2494734.1 Length: 628
+Range 1: 482 to 628
+
+Score:262 bits(670), Expect:2e-81, 
+Method:Compositional matrix adjust., 
+Identities:125/147(85%), Positives:136/147(92%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AVTALWGKV VDEVGGEALGRLLVVYPWT+RFF+SFGDLS   A+MGN +
+Sbjct  482  MVHLTAEEKAAVTALWGKVKVDEVGGEALGRLLVVYPWTRRFFDSFGDLSNASAIMGNTQ  541
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +FSDGL HLD+LKGTFA LSELHCDKLHVDPENF+LLGNVLVCVLA +FG
+Sbjct  542  VKAHGKKVLNSFSDGLKHLDDLKGTFAHLSELHCDKLHVDPENFKLLGNVLVCVLARNFG  601
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            +EFTP +QAAYQKVVAGVANALAHKYH
+Sbjct  602  QEFTPELQAAYQKVVAGVANALAHKYH  628
+
+
+
+
+Range 2: 1 to 145
+
+Score:241 bits(615), Expect:2e-73, 
+Method:Compositional matrix adjust., 
+Identities:111/145(77%), Positives:131/145(90%), Gaps:0/145(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH + EEK+A+T+LWGKV+V+E GG+ALGRLLVVYPWTQRFF++FG+LS+  A+MGNPK
+Sbjct  1    MVHFSAEEKTAITSLWGKVDVEEAGGQALGRLLVVYPWTQRFFDNFGNLSSSSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VK+HGKKVL +F D + +LDNLK TFA LSELHCDKLHVDPENFRLLGNVLV VLA HFG
+Sbjct  61   VKSHGKKVLTSFGDAIKNLDNLKNTFAKLSELHCDKLHVDPENFRLLGNVLVIVLASHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHK  145
+            +EFTP VQA++QK+VAGVANALAHK
+Sbjct  121  REFTPEVQASWQKLVAGVANALAHK  145
+
+
+
+
+Range 3: 250 to 363
+
+Score:179 bits(454), Expect:8e-50, 
+Method:Compositional matrix adjust., 
+Identities:81/114(71%), Positives:98/114(85%), Gaps:0/114(0%)
+
+Query  31   RLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKAHGKKVLGAFSDGLAHLDNLKGTFATLS  90
+            +LLVVYPWTQRFF++FG+LS+  AVMGNPKVKAHGKKVL +F + + H+D++KGTFA LS
+Sbjct  250  KLLVVYPWTQRFFDNFGNLSSDSAVMGNPKVKAHGKKVLTSFGNAVKHMDDIKGTFAKLS  309
+
+Query  91   ELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAH  144
+            ELHCDKLHVDPENFRLL N+++ VLA HF KEFTP +QA +QK+   VANALAH
+Sbjct  310  ELHCDKLHVDPENFRLLDNMILIVLATHFSKEFTPQMQAVWQKLTTAVANALAH  363
+
+
+
+
+Range 4: 179 to 250
+
+Score:70.5 bits(171), Expect:1e-10, 
+Method:Compositional matrix adjust., 
+Identities:39/86(45%), Positives:51/86(59%), Gaps:14/86(16%)
+
+Query  60   KVKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHF  119
+            +VK  GKKV  +  +   +LD+L+G F  LSEL CD+L +              VL   +
+Sbjct  179  QVKFRGKKVWNSLGESRRNLDDLRGPFVQLSELPCDRLKI--------------VLTKDY  224
+
+Query  120  GKEFTPPVQAAYQKVVAGVANALAHK  145
+            GKEFT   QAA+QK+V G+ANALAHK
+Sbjct  225  GKEFTLQRQAAWQKMVTGLANALAHK  250
+
+
+
+
+>hemoglobin subunit beta [Globicephala melas]
+Sequence ID: XP_030687064.1 Length: 147
+Range 1: 1 to 147
+
+Score:246 bits(629), Expect:2e-81, 
+Method:Compositional matrix adjust., 
+Identities:129/147(88%), Positives:136/147(92%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEKSAVTALWGKVNV+EVGGEALGRLLVVYPWTQRFFESFGDLST DAVM NPK
+Sbjct  1    MVHLTGEEKSAVTALWGKVNVEEVGGEALGRLLVVYPWTQRFFESFGDLSTADAVMKNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VK HG+KVL +F +GL HLD+LKGTFA LSELHCDKLHVDPENFRLLGNVLV VLA HFG
+Sbjct  61   VKKHGQKVLASFGEGLKHLDDLKGTFAALSELHCDKLHVDPENFRLLGNVLVVVLARHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP +Q+AYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPELQSAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta-A/B [Prionailurus iriomotensis]
+Sequence ID: GAB5577474.1 Length: 301
+Range 1: 155 to 301
+
+Score:252 bits(644), Expect:2e-81, 
+Method:Compositional matrix adjust., 
+Identities:120/147(82%), Positives:130/147(88%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            M  L+ EEK  V  LWGKVNVDEVGGEALGRLLVVYPWTQRFF+SFGDLS+ DA+M N K
+Sbjct  155  MGFLSAEEKGLVNGLWGKVNVDEVGGEALGRLLVVYPWTQRFFQSFGDLSSADAIMSNSK  214
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +FSDGL ++D+LKG FA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  215  VKAHGKKVLNSFSDGLKNIDDLKGAFAKLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  274
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+             EF P VQAA+QKVVAGVA+ALAHKYH
+Sbjct  275  HEFNPQVQAAFQKVVAGVASALAHKYH  301
+
+
+
+
+Range 2: 1 to 144
+
+Score:222 bits(566), Expect:1e-69, 
+Method:Compositional matrix adjust., 
+Identities:102/144(71%), Positives:123/144(85%), Gaps:0/144(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+AV +LW KVNV+ VGGE LGRLLVVYPWTQRFF++FG+LS+  A+MGNPK
+Sbjct  1    MVHFTAEEKAAVVSLWAKVNVELVGGEVLGRLLVVYPWTQRFFDNFGNLSSESAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F + + H+D+LK TFA LSELHCDK+HVDPENF+LLGN+++ VLA HF 
+Sbjct  61   VKAHGKKVLTSFGNAVKHMDDLKDTFAELSELHCDKMHVDPENFKLLGNMILIVLATHFS  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAH  144
+            KEF+P VQAA+QK+   VANALAH
+Sbjct  121  KEFSPQVQAAWQKLTTAVANALAH  144
+
+
+
+
+>hemoglobin, epsilon 1 [Bos taurus]
+Sequence ID: NP_001103977.1 Length: 147
+Range 1: 1 to 147
+
+Score:246 bits(629), Expect:2e-81, 
+Method:Compositional matrix adjust., 
+Identities:114/147(78%), Positives:131/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+A+T LWGKVNV+E GGEALGRLLVVYPWTQRFF+SFG+LS+  A+MGNPK
+Sbjct  1    MVHFTAEEKAAITGLWGKVNVEEAGGEALGRLLVVYPWTQRFFDSFGNLSSASAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F + + +LDNLKG FA LSELHCDKLHVDPENFRLLGNV+V +LA HFG
+Sbjct  61   VKAHGKKVLTSFGEAIKNLDNLKGAFAKLSELHCDKLHVDPENFRLLGNVIVIILATHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            +EFTP VQAA+QK+V+GVA ALAHKYH
+Sbjct  121  REFTPDVQAAWQKLVSGVATALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta-2 [Rattus norvegicus]
+Sequence ID: NP_001104739.1 Length: 147
+Range 1: 1 to 147
+
+Score:246 bits(629), Expect:2e-81, 
+Method:Compositional matrix adjust., 
+Identities:116/147(79%), Positives:128/147(87%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT  EK+ V+ LWGKVN D VG EALGRLLVVYPWTQR+F  FGDLS+  A+MGNP+
+Sbjct  1    MVHLTDAEKATVSGLWGKVNADNVGAEALGRLLVVYPWTQRYFSKFGDLSSASAIMGNPQ  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKV+ AF+DGL HLDNLKGTFA LSELHCDKLHVDPENFRLLGN++V VL HH G
+Sbjct  61   VKAHGKKVINAFNDGLKHLDNLKGTFAHLSELHCDKLHVDPENFRLLGNMIVIVLGHHLG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP  QAA+QKVVAGVA+ALAHKYH
+Sbjct  121  KEFTPCAQAAFQKVVAGVASALAHKYH  147
+
+
+
+
+>hemoglobin subunit epsilon [Monodelphis domestica]
+Sequence ID: XP_001365409.1 Length: 147
+Range 1: 1 to 147
+
+Score:246 bits(628), Expect:3e-81, 
+Method:Compositional matrix adjust., 
+Identities:113/147(77%), Positives:131/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH TPEEKSA+T++WGKV+V+ +GGEALGRLLVVYPWTQRFF+SFG+LS+P A+MGNPK
+Sbjct  1    MVHFTPEEKSAITSIWGKVDVEAIGGEALGRLLVVYPWTQRFFDSFGNLSSPSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VK HGKKVL +  D + +LDNLKGTF+ LSELHCDKLHVDPENFRLLGNVL+ VL   FG
+Sbjct  61   VKTHGKKVLTSLGDAVKNLDNLKGTFSKLSELHCDKLHVDPENFRLLGNVLIIVLGAEFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA QK+V+GVA+ALAHKYH
+Sbjct  121  KEFTPEVQAASQKLVSGVASALAHKYH  147
+
+
+
+
+>hemoglobin subunit epsilon isoform 2-T2 [Sus scrofa]
+Sequence ID: KAO0893621.1 Length: 144
+Range 1: 1 to 144
+
+Score:246 bits(627), Expect:3e-81, 
+Method:Compositional matrix adjust., 
+Identities:115/144(80%), Positives:127/144(88%), Gaps:0/144(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+ +T LW +VNV+E GGEA+GRLLVVYPWTQRFFESFGDLS  DAVMGNPK
+Sbjct  1    MVHFTAEEKAVITGLWSRVNVEETGGEAVGRLLVVYPWTQRFFESFGDLSNADAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +FSDGL HLDNLKGTFA LSELHCD+LHVDPENFRLLGNV+V +LA  FG
+Sbjct  61   VKAHGKKVLQSFSDGLKHLDNLKGTFAKLSELHCDQLHVDPENFRLLGNVIVVILARRFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAH  144
+             +F P +QAA+QKVVAGVANALAH
+Sbjct  121  NDFNPDLQAAFQKVVAGVANALAH  144
+
+
+
+
+>hemoglobin subunit epsilon [Tenrec ecaudatus]
+Sequence ID: XP_075404663.1 Length: 147
+Range 1: 1 to 147
+
+Score:246 bits(627), Expect:3e-81, 
+Method:Compositional matrix adjust., 
+Identities:114/147(78%), Positives:131/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MV+ T EEK+AVT+LWGKVNVDE GGEALGRLLVVYPWTQRFF++FG+LS+  A+MGNPK
+Sbjct  1    MVNFTAEEKAAVTSLWGKVNVDEAGGEALGRLLVVYPWTQRFFDTFGNLSSASAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + ++DNLK TFA LSELHCDKLHVDPENFRLLGNVLV +LA HFG
+Sbjct  61   VKAHGKKVLTSFGDAVKNMDNLKSTFAKLSELHCDKLHVDPENFRLLGNVLVIILATHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP +QAA+QK+V GVA AL+HKYH
+Sbjct  121  KEFTPEMQAAWQKLVMGVATALSHKYH  147
+
+
+
+
+>hemoglobin subunit epsilon isoform 2-T2 [Urocitellus parryii]
+Sequence ID: KAM4850973.1 Length: 147
+Range 1: 1 to 147
+
+Score:246 bits(627), Expect:4e-81, 
+Method:Compositional matrix adjust., 
+Identities:110/147(75%), Positives:134/147(91%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+ +++LWGK+NV+E GGEALGRLLVVYPWTQRFF+SFG++S+P A+MGNPK
+Sbjct  1    MVHLTAEEKNLISSLWGKLNVEETGGEALGRLLVVYPWTQRFFDSFGNMSSPSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VK+HGKKVL +F D + +LDNLKG FA LSELHCDKLHVDPENF+LLGN+LV ++A HFG
+Sbjct  61   VKSHGKKVLTSFGDAIKNLDNLKGAFAKLSELHCDKLHVDPENFKLLGNMLVIIMAKHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP +QA++QK+VAGVA+ALAHKYH
+Sbjct  121  KEFTPEMQASWQKMVAGVASALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta-like [Megascapheus bottae]
+Sequence ID: XP_090204423.1 Length: 147
+Range 1: 1 to 147
+
+Score:246 bits(627), Expect:4e-81, 
+Method:Compositional matrix adjust., 
+Identities:117/147(80%), Positives:129/147(87%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT +EK+ V ++WGKVNVD  GGEALGRLLVVYPWTQRFF+SFGDLS  DAVM NPK
+Sbjct  1    MVHLTADEKANVASVWGKVNVDGAGGEALGRLLVVYPWTQRFFDSFGDLSNADAVMNNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VK HGKKVL +FS+GL HLDNLKGTFA+LSELHCDKLHVDPENFRLLGNV+V VL+ H G
+Sbjct  61   VKEHGKKVLHSFSNGLQHLDNLKGTFASLSELHCDKLHVDPENFRLLGNVIVIVLSRHLG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTP  QAA+QKVVAGVA AL HKYH
+Sbjct  121  KDFTPEAQAAFQKVVAGVATALGHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta [Tamiasciurus hudsonicus]
+Sequence ID: B3EWD8.1 Length: 146
+Range 1: 1 to 146
+
+Score:245 bits(626), Expect:5e-81, 
+Method:Compositional matrix adjust., 
+Identities:116/146(79%), Positives:130/146(89%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHL+ EEK+A+  LWGK   DEVGGEALGRLLVVYPWTQRFF+SFGDLS+  A+M N KV
+Sbjct  1    VHLSGEEKTALATLWGKNVADEVGGEALGRLLVVYPWTQRFFDSFGDLSSASALMSNAKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVL +FS+GL HLD+LKGTF++LSELHCDKLHVDPENFRLLGN+LV V+AHH GK
+Sbjct  61   KAHGKKVLDSFSEGLKHLDDLKGTFSSLSELHCDKLHVDPENFRLLGNMLVLVMAHHLGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            +FTP  QAAYQKVVAGVANALAHKYH
+Sbjct  121  DFTPAAQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta-S/F; AltName: Full=Beta-S/F-globin; AltName: Full=Hemoglobin beta-S/F chain [Urocitellus townsendii]
+Sequence ID: P07410.1 Length: 146
+Range 1: 1 to 146
+
+Score:244 bits(624), Expect:1e-80, 
+Method:Compositional matrix adjust., 
+Identities:113/146(77%), Positives:130/146(89%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLT  EK+A++  WGKVN  E+G EALGRLLVVYPWTQRFF+SFGDLS+  AVMGN KV
+Sbjct  1    VHLTDGEKNAISTAWGKVNAAEIGAEALGRLLVVYPWTQRFFDSFGDLSSASAVMGNAKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKV+ +FS+GL HLDNLKGTFA+LSELHCDKLHVDPENF+LLGN++V V+AHH GK
+Sbjct  61   KAHGKKVIDSFSNGLKHLDNLKGTFASLSELHCDKLHVDPENFKLLGNMIVIVMAHHLGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            +FTP  QAA+QKVVAGVANAL+HKYH
+Sbjct  121  DFTPEAQAAFQKVVAGVANALSHKYH  146
+
+
+
+
+>hemoglobin subunit epsilon isoform 1-T1 [Sus scrofa]
+Sequence ID: KAO0893620.1 Length: 147
+Range 1: 1 to 147
+
+Score:244 bits(624), Expect:1e-80, 
+Method:Compositional matrix adjust., 
+Identities:111/147(76%), Positives:130/147(88%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+ +T LW +VNV+E GGEA+GRLLVVYPWTQRFF+SFG++S+P A+MGNPK
+Sbjct  1    MVHFTAEEKAVITGLWSRVNVEETGGEAVGRLLVVYPWTQRFFDSFGNMSSPSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + ++DNLKGTFA LSELHCDKLHVDPENFRLLGN++V +LA HFG
+Sbjct  61   VKAHGKKVLTSFGDAVKNMDNLKGTFAKLSELHCDKLHVDPENFRLLGNMIVIILASHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+             EFTP VQAA+QK+VAGVA ALAHKYH
+Sbjct  121  GEFTPEVQAAWQKLVAGVATALAHKYH  147
+
+
+
+
+>hemoglobin subunit epsilon [Tupaia tana]
+Sequence ID: KAN7991170.1 Length: 147
+Range 1: 1 to 147
+
+Score:244 bits(623), Expect:1e-80, 
+Method:Compositional matrix adjust., 
+Identities:112/147(76%), Positives:132/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+A+T+LWGKVNV+E G EALGRLLVVYPWTQRFF+SFG+LS+P A+MGNPK
+Sbjct  1    MVHFTAEEKTAITSLWGKVNVEEAGHEALGRLLVVYPWTQRFFDSFGNLSSPSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F+D + ++DNLK  FA LSELHCDKLHVDPENF+LLGN+LV V+A HFG
+Sbjct  61   VKAHGKKVLTSFADAIKNMDNLKSAFAKLSELHCDKLHVDPENFKLLGNMLVIVMASHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEF+P VQAA+QK+V+GVA ALAHKYH
+Sbjct  121  KEFSPEVQAAWQKLVSGVAIALAHKYH  147
+
+
+
+
+>hemoglobin subunit epsilon [Pipistrellus kuhlii]
+Sequence ID: XP_036284037.1 Length: 147
+Range 1: 1 to 147
+
+Score:244 bits(623), Expect:2e-80, 
+Method:Compositional matrix adjust., 
+Identities:113/147(77%), Positives:129/147(87%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+AVT +W KVNV+E GGE LGRLLVVYPWTQRFF++FG+LS+  A+MGNPK
+Sbjct  1    MVHFTAEEKTAVTNVWSKVNVEETGGEVLGRLLVVYPWTQRFFDNFGNLSSSSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + ++DNLK  FA LSELHCDKLHVDPENFRLLGNV+V VLA HFG
+Sbjct  61   VKAHGKKVLTSFGDAVKNMDNLKSAFAKLSELHCDKLHVDPENFRLLGNVMVIVLASHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA+QK+VAGVANA+AHKYH
+Sbjct  121  KEFTPDVQAAWQKLVAGVANAMAHKYH  147
+
+
+
+
+>Chain A, MODULE-SUBSTITUTED CHIMERA HEMOGLOBIN BETA-ALPHA [Homo sapiens]
+Sequence ID: 1CH4_A Length: 146
+Range 1: 1 to 146
+
+Score:244 bits(623), Expect:2e-80, 
+Method:Compositional matrix adjust., 
+Identities:120/146(82%), Positives:126/146(86%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKL VDP NF+LL + L+  LA H   
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLRVDPVNFKLLSHCLLVTLAAHLPA  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTP V A+  KV+A V+  L  KY 
+Sbjct  121  EFTPAVHASLDKVLASVSTVLTSKYR  146
+
+
+
+
+>hemoglobin subunit epsilon [Talpa occidentalis]
+Sequence ID: XP_037377646.1 Length: 147
+Range 1: 1 to 147
+
+Score:244 bits(623), Expect:2e-80, 
+Method:Compositional matrix adjust., 
+Identities:113/147(77%), Positives:130/147(88%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+ +T LWGKVNV++ GGEALGRLLVVYPWTQRFF++FG+LS+  A+MGNPK
+Sbjct  1    MVHFTSEEKAIITGLWGKVNVEDAGGEALGRLLVVYPWTQRFFDTFGNLSSASAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL AF D + ++DNLKG FA LSELHCDKLHVDPENFRLLGNV+V VLA HFG
+Sbjct  61   VKAHGKKVLTAFGDAVKNIDNLKGAFAKLSELHCDKLHVDPENFRLLGNVMVIVLASHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTP VQAA+QK+V+GVA ALAHKYH
+Sbjct  121  KDFTPEVQAAWQKLVSGVATALAHKYH  147
+
+
+
+
+>beta-globin subunit [Peromyscus boylii]
+Sequence ID: AJQ20777.1 Length: 147
+Range 1: 1 to 147
+
+Score:244 bits(622), Expect:2e-80, 
+Method:Compositional matrix adjust., 
+Identities:114/147(78%), Positives:129/147(87%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT  EK+ VT LWGKV  DE+GGEALGRLL VYPWTQRFF+SFGDLS+  A+M N K
+Sbjct  1    MVHLTDAEKALVTGLWGKVKPDEIGGEALGRLLGVYPWTQRFFDSFGDLSSASAIMSNAK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKV+ +FS+GL HLDNLKGTFA+LSELHCDKLHVDPENF+LLGN++V V+AHH G
+Sbjct  61   VKAHGKKVIDSFSEGLKHLDNLKGTFASLSELHCDKLHVDPENFKLLGNMIVIVMAHHLG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTP  QAAYQKVV+GVA ALAHKYH
+Sbjct  121  KDFTPAAQAAYQKVVSGVATALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta, partial [Trichechus manatus latirostris]
+Sequence ID: XP_004391255.1 Length: 143
+Range 1: 1 to 143
+
+Score:244 bits(622), Expect:2e-80, 
+Method:Compositional matrix adjust., 
+Identities:116/143(81%), Positives:124/143(86%), Gaps:0/143(0%)
+
+Query  5    TPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKAH  64
+            TPEEK+ V  LW KVNV E GGEALGRLLVVYPWTQRFFE FGDLS+  A+M NPKVKAH
+Sbjct  1    TPEEKALVIGLWAKVNVKEYGGEALGRLLVVYPWTQRFFEHFGDLSSASAIMNNPKVKAH  60
+
+Query  65   GKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEFT  124
+            G+KV  +F DGL HL++LKG FA LSELHCDKLHVDPENFRLLGNVLVCVLA HFGKEF+
+Sbjct  61   GEKVFTSFGDGLKHLEDLKGAFAELSELHCDKLHVDPENFRLLGNVLVCVLARHFGKEFS  120
+
+Query  125  PPVQAAYQKVVAGVANALAHKYH  147
+            P  QAAYQKVVAGVANALAHKYH
+Sbjct  121  PEAQAAYQKVVAGVANALAHKYH  143
+
+
+
+
+>hemoglobin subunit beta isoform X3 [Acomys russatus]
+Sequence ID: XP_051005078.1 Length: 147
+Range 1: 1 to 147
+
+Score:243 bits(621), Expect:3e-80, 
+Method:Compositional matrix adjust., 
+Identities:115/147(78%), Positives:129/147(87%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT  EK+AV  LWGKVN D VG EALGRLLVVYPWTQRFF+SFGDLS+  AVMGN K
+Sbjct  1    MVHLTDAEKAAVGGLWGKVNADAVGAEALGRLLVVYPWTQRFFDSFGDLSSASAVMGNAK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            V+AHGKKV+ +F++GL HLDNLKGTFA+LSELHCDKLHVDPENFRLLGNV+V VL+ H G
+Sbjct  61   VQAHGKKVIHSFAEGLKHLDNLKGTFASLSELHCDKLHVDPENFRLLGNVIVVVLSKHLG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTP  QAA+QKVV+GVA ALAHKYH
+Sbjct  121  KDFTPSAQAAFQKVVSGVATALAHKYH  147
+
+
+
+
+>hemoglobin subunit epsilon-1-like [Desmodus rotundus]
+Sequence ID: XP_053781668.1 Length: 147
+Range 1: 1 to 147
+
+Score:243 bits(619), Expect:6e-80, 
+Method:Compositional matrix adjust., 
+Identities:113/147(77%), Positives:128/147(87%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+A+T +W KVNV+E GGEALGRLL VYPWTQRFF++FG+LS+  A+MGNPK
+Sbjct  1    MVHFTSEEKAAITNVWSKVNVEEAGGEALGRLLAVYPWTQRFFDNFGNLSSSSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + +LDNLKGTFA LSELHCDKLHVDPENF+LLGNVL  +LA HFG
+Sbjct  61   VKAHGKKVLTSFGDAIKNLDNLKGTFAKLSELHCDKLHVDPENFKLLGNVLEIILASHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEF+P VQAAY KVVAGVA ALAHKYH
+Sbjct  121  KEFSPQVQAAYHKVVAGVATALAHKYH  147
+
+
+
+
+>hemoglobin subunit delta [Loxodonta africana]
+Sequence ID: NP_001267811.1 Length: 147
+Range 1: 1 to 147
+
+Score:243 bits(619), Expect:6e-80, 
+Method:Compositional matrix adjust., 
+Identities:119/147(81%), Positives:129/147(87%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MV+LT  EK+ VT LWGKVNV E+GGEAL RLLVVYPWT+RFFE FGDLST +AV+ N K
+Sbjct  1    MVNLTAAEKTQVTNLWGKVNVKELGGEALSRLLVVYPWTRRFFEHFGDLSTAEAVLHNAK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            V AHG+KVL +F +GL HLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLV VLA HFG
+Sbjct  61   VLAHGEKVLTSFGEGLKHLDNLKGTFADLSELHCDKLHVDPENFRLLGNVLVIVLARHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAY+KVVAGVANALAHKYH
+Sbjct  121  KEFTPDVQAAYEKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit delta [Scalopus aquaticus]
+Sequence ID: ADJ17355.1 Length: 147
+Range 1: 1 to 147
+
+Score:242 bits(618), Expect:8e-80, 
+Method:Compositional matrix adjust., 
+Identities:113/147(77%), Positives:129/147(87%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH++ EEK  VT++WGKVNVD++G EALGRLLVVYPWTQRFF+SFGDLS+P A+MGNPK
+Sbjct  1    MVHMSAEEKGIVTSMWGKVNVDDIGAEALGRLLVVYPWTQRFFDSFGDLSSPAAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKV  + SDG+ +LDNLKGT+A LSELHCDKLHVDPENFRLLGNVLVCVLA + G
+Sbjct  61   VKAHGKKVAHSISDGIKNLDNLKGTYAKLSELHCDKLHVDPENFRLLGNVLVCVLARNLG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP  Q A+QK+V  VA ALAHKYH
+Sbjct  121  KEFTPHAQTAFQKMVLEVAAALAHKYH  147
+
+
+
+
+>hemoglobin subunit epsilon [Sciurus carolinensis]
+Sequence ID: XP_047372796.1 Length: 147
+Range 1: 1 to 147
+
+Score:242 bits(618), Expect:9e-80, 
+Method:Compositional matrix adjust., 
+Identities:112/147(76%), Positives:130/147(88%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MV+L  EEKS + +LWGK+NV+E GGEALGRLLVVYPWTQRFF+SFG++S+  A+MGNPK
+Sbjct  1    MVNLNAEEKSIICSLWGKLNVEETGGEALGRLLVVYPWTQRFFDSFGNMSSSSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F + + +LDNLKG FA LSELHCDKLHVDPENF+LLGNVLV VLA HFG
+Sbjct  61   VKAHGKKVLTSFGEAIKNLDNLKGAFAKLSELHCDKLHVDPENFKLLGNVLVIVLASHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA+QK+V+GVANAL HKYH
+Sbjct  121  KEFTPEVQAAWQKLVSGVANALGHKYH  147
+
+
+
+
+>hemoglobin subunit epsilon [Miniopterus natalensis]
+Sequence ID: XP_016070463.1 Length: 147
+Range 1: 1 to 147
+
+Score:242 bits(618), Expect:9e-80, 
+Method:Compositional matrix adjust., 
+Identities:112/147(76%), Positives:130/147(88%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+A+T +WGKVNV+E GGEALGRLLVVYPWTQRFF+SFG++S+P A+MGNPK
+Sbjct  1    MVHFTSEEKAAITKVWGKVNVEEAGGEALGRLLVVYPWTQRFFDSFGNMSSPSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + +LDNLK TFA LSELH DKLHVDPENFRLLGNV++ VLA HFG
+Sbjct  61   VKAHGKKVLISFGDAVKNLDNLKSTFAKLSELHFDKLHVDPENFRLLGNVMLIVLATHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEF+P VQAA+QK+V GVANA+AHKY 
+Sbjct  121  KEFSPEVQAAWQKLVVGVANAMAHKYQ  147
+
+
+
+
+>hemoglobin subunit beta isoform X1 [Ochotona princeps]
+Sequence ID: XP_004590017.2 Length: 147
+Range 1: 1 to 147
+
+Score:242 bits(617), Expect:1e-79, 
+Method:Compositional matrix adjust., 
+Identities:125/147(85%), Positives:135/147(91%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL+ EEK+AVTALWGKVNVDEVGGE LGRLLVVYPWTQRFFE+FGDLS+  AVMGN K
+Sbjct  1    MVHLSAEEKAAVTALWGKVNVDEVGGETLGRLLVVYPWTQRFFETFGDLSSASAVMGNAK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VK HGKKV+ AFS+GL HLDNLKGTFA LSELHCDKLHVDPENF+LLGNVLV VL+HHFG
+Sbjct  61   VKTHGKKVMNAFSEGLHHLDNLKGTFAKLSELHCDKLHVDPENFKLLGNVLVVVLSHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+             EFTP VQAA+QKVV+GVANALAHKYH
+Sbjct  121  GEFTPQVQAAWQKVVSGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit delta-like [Dipodomys spectabilis]
+Sequence ID: XP_042544957.1 Length: 147
+Range 1: 1 to 147
+
+Score:241 bits(616), Expect:2e-79, 
+Method:Compositional matrix adjust., 
+Identities:115/147(78%), Positives:129/147(87%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL+ EEK+AV A+W KVNVD  G EALGRLLVVYPWTQRFF+SFGDLS+ DA+M NPK
+Sbjct  1    MVHLSGEEKAAVAAVWSKVNVDCAGAEALGRLLVVYPWTQRFFDSFGDLSSADAIMNNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F DGL HLDNLKGT+A+LSELHCDKLHVDPENFRLLGNV+V VL+ + G
+Sbjct  61   VKAHGKKVLHSFDDGLHHLDNLKGTYASLSELHCDKLHVDPENFRLLGNVIVVVLSRNLG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTP  QAA+QKVVAGVA AL HKYH
+Sbjct  121  KDFTPVAQAAFQKVVAGVATALGHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta [Tamias merriami]
+Sequence ID: B3EWC8.1 Length: 146
+Range 1: 1 to 146
+
+Score:241 bits(616), Expect:2e-79, 
+Method:Compositional matrix adjust., 
+Identities:125/146(86%), Positives:133/146(91%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLT EEKSAV ALWGKVN DEVGGEALGRLLVVYPWTQRFF+SFGDLS+  AVM NPKV
+Sbjct  1    VHLTAEEKSAVAALWGKVNTDEVGGEALGRLLVVYPWTQRFFDSFGDLSSASAVMSNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKV  +FS+GL HLDNLKGTFA+LSELHCDKLHVDPENF+LLGNVLV VLAHH GK
+Sbjct  61   KAHGKKVFDSFSNGLKHLDNLKGTFASLSELHCDKLHVDPENFKLLGNVLVVVLAHHLGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTP VQ+A+QKVV GVANALAHKYH
+Sbjct  121  EFTPQVQSAFQKVVTGVANALAHKYH  146
+
+
+
+
+>hemoglobin subunit epsilon [Papio anubis]
+Sequence ID: NP_001162322.1 Length: 147
+Range 1: 1 to 147
+
+Score:241 bits(616), Expect:2e-79, 
+Method:Compositional matrix adjust., 
+Identities:110/147(75%), Positives:130/147(88%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+AVT+LW K+NV+E GGEALGRLLVVYPWTQRFF+SFG+LS+P A++GNPK
+Sbjct  1    MVHFTAEEKAAVTSLWSKINVEETGGEALGRLLVVYPWTQRFFDSFGNLSSPSAILGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + ++DNLK  FA LSELHCDKLHVDPENF+LLGNV+V +LA HFG
+Sbjct  61   VKAHGKKVLTSFGDAIKNMDNLKTAFAKLSELHCDKLHVDPENFKLLGNVMVIILATHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            +EFTP VQAA+QK+V+ VA ALAHKYH
+Sbjct  121  REFTPEVQAAWQKLVSAVAIALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta-1-like [Apodemus sylvaticus]
+Sequence ID: XP_052011964.1 Length: 147
+Range 1: 1 to 147
+
+Score:241 bits(616), Expect:2e-79, 
+Method:Compositional matrix adjust., 
+Identities:113/147(77%), Positives:125/147(85%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT  EKS V  LWGKVN D +G EALGRLLVVYPWTQR+F+ FGDLS+  A+MGN  
+Sbjct  1    MVHLTDAEKSLVQGLWGKVNADVIGAEALGRLLVVYPWTQRYFDKFGDLSSASAIMGNAN  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKV+ AF +GL HLD+LKGTFA+LSELHCDKLHVDPENFRLLGN++V VL HH G
+Sbjct  61   VKAHGKKVINAFDNGLKHLDSLKGTFASLSELHCDKLHVDPENFRLLGNMIVIVLGHHLG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTP  QAAYQKVVAGVA ALAHKYH
+Sbjct  121  KDFTPAAQAAYQKVVAGVATALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit epsilon; AltName: Full=Epsilon-globin; AltName: Full=Hemoglobin epsilon chain [Propithecus verreauxi]
+Sequence ID: Q95238.3 Length: 147
+Range 1: 1 to 147
+
+Score:241 bits(616), Expect:2e-79, 
+Method:Compositional matrix adjust., 
+Identities:110/147(75%), Positives:130/147(88%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEKS + ++WGKVNV+E GGEALGRLLVVYPWTQRFF++FG+LS+P A+MGNPK
+Sbjct  1    MVHFTAEEKSTILSVWGKVNVEEAGGEALGRLLVVYPWTQRFFDNFGNLSSPSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F + + ++DNLKG FA LSELHCDKLHVDPENF+LLGN +V +LA HFG
+Sbjct  61   VKAHGKKVLTSFGEAVKNMDNLKGAFAKLSELHCDKLHVDPENFKLLGNAMVIILATHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA+QK+V+GVA ALAHKYH
+Sbjct  121  KEFTPDVQAAWQKLVSGVATALAHKYH  147
+
+
+
+
+>Hemoglobin subunit epsilon [Saguinus oedipus]
+Sequence ID: KAK2100851.1 Length: 169
+Range 1: 23 to 169
+
+Score:242 bits(618), Expect:2e-79, 
+Method:Compositional matrix adjust., 
+Identities:112/147(76%), Positives:131/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+A+T+LWGK+NV+E GGEALGRLLVVYPWTQRFF++FG+LS+P A++GNPK
+Sbjct  23   MVHFTAEEKAAITSLWGKMNVEEAGGEALGRLLVVYPWTQRFFDNFGNLSSPSAILGNPK  82
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + ++DNLK TFA LSELHCDKLHVDPENFRLLGNVLV +LA HFG
+Sbjct  83   VKAHGKKVLTSFGDAIKNMDNLKTTFAKLSELHCDKLHVDPENFRLLGNVLVIILATHFG  142
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA+QK+V+ VA AL HKYH
+Sbjct  143  KEFTPEVQAAWQKLVSAVAIALGHKYH  169
+
+
+
+
+>hemoglobin subunit beta isoform 2 [Muscardinus avellanarius]
+Sequence ID: XP_080558934.1 Length: 147
+Range 1: 1 to 147
+
+Score:241 bits(615), Expect:3e-79, 
+Method:Compositional matrix adjust., 
+Identities:124/147(84%), Positives:133/147(90%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+AVT+ W KVNV+E+G E LGRLLVVYPWTQRFF+SFGDLS+  AVMGNPK
+Sbjct  1    MVHFTAEEKAAVTSTWKKVNVEEIGAETLGRLLVVYPWTQRFFDSFGDLSSASAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL AFS+GL HLDNLKGTFA+LSELHCDKLHVDPENFRLLGNVLV VLAHHFG
+Sbjct  61   VKAHGKKVLNAFSEGLNHLDNLKGTFASLSELHCDKLHVDPENFRLLGNVLVVVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA+QKVV GVA ALAHKYH
+Sbjct  121  KEFTPQVQAAFQKVVTGVATALAHKYH  147
+
+
+
+
+>hypothetical protein E2I00_016290 [Balaenoptera physalus]
+Sequence ID: KAB0388602.1 Length: 336
+Range 1: 1 to 145
+
+Score:248 bits(632), Expect:3e-79, 
+Method:Compositional matrix adjust., 
+Identities:113/145(78%), Positives:131/145(90%), Gaps:0/145(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+A+T+LWGKVNV+E GGEALGRLLVVYPWTQRFF+SFG+LS+P A+MGNPK
+Sbjct  1    MVHFTAEEKAAITSLWGKVNVEEAGGEALGRLLVVYPWTQRFFDSFGNLSSPSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + ++DNLKG FA LSELHCDKLHVDPENFRLLGNV+V +LA HFG
+Sbjct  61   VKAHGKKVLTSFGDAVKNMDNLKGAFAKLSELHCDKLHVDPENFRLLGNVMVIILASHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHK  145
+            +EFTP +QAA+QK+VAGVA ALAHK
+Sbjct  121  REFTPELQAAWQKLVAGVATALAHK  145
+
+
+
+
+Range 2: 199 to 336
+
+Score:154 bits(389), Expect:1e-42, 
+Method:Compositional matrix adjust., 
+Identities:79/148(53%), Positives:101/148(68%), Gaps:11/148(7%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK  V +LW K+NV+  GGE+LGR          FF +F +L +   +MGNPK
+Sbjct  199  MVHFTAEEKEVVASLWAKMNVEVAGGESLGR----------FFYNFANLYSESTIMGNPK  248
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRL-LGNVLVCVLAHHF  119
+            VKAHG+KVL +F + + H+D+LKGTFA LSEL+ DKLHVD ENFR+  G   +  LA HF
+Sbjct  249  VKAHGRKVLTSFGNAIKHMDDLKGTFAHLSELYFDKLHVDSENFRVSSGQHDIDCLATHF  308
+
+Query  120  GKEFTPPVQAAYQKVVAGVANALAHKYH  147
+             +EFT  +QAA+QK+   VANA+A KY 
+Sbjct  309  SEEFTQKMQAAWQKLTEAVANAVAKKYQ  336
+
+
+
+
+>hemoglobin subunit epsilon [Oryctolagus cuniculus]
+Sequence ID: NP_001164975.1 Length: 147
+Range 1: 1 to 147
+
+Score:241 bits(615), Expect:3e-79, 
+Method:Compositional matrix adjust., 
+Identities:111/147(76%), Positives:129/147(87%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH TPEEK  ++  WG+VN+DE GGEALGRLLVVYPWTQRFF++FG+LS+  A+MGNPK
+Sbjct  1    MVHFTPEEKCIISKQWGQVNIDETGGEALGRLLVVYPWTQRFFDNFGNLSSSSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + ++DNLKG FA LSELHCDKLHVDPENF+LLGNVL+ VLA HFG
+Sbjct  61   VKAHGKKVLTSFGDAIKNMDNLKGAFAKLSELHCDKLHVDPENFKLLGNVLLIVLATHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA+QK+V+GVA ALAHKYH
+Sbjct  121  KEFTPEVQAAWQKLVSGVAIALAHKYH  147
+
+
+
+
+>TPA: globin B2 [Oryctolagus cuniculus]
+Sequence ID: SAI82234.1 Length: 189
+Range 1: 43 to 189
+
+Score:243 bits(619), Expect:3e-79, 
+Method:Compositional matrix adjust., 
+Identities:111/147(76%), Positives:129/147(87%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH TPEEK  ++  WG+VN+DE GGEALGRLLVVYPWTQRFF++FG+LS+  A+MGNPK
+Sbjct  43   MVHFTPEEKCIISKQWGQVNIDETGGEALGRLLVVYPWTQRFFDNFGNLSSSSAIMGNPK  102
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + ++DNLKG FA LSELHCDKLHVDPENF+LLGNVLV VLA +FG
+Sbjct  103  VKAHGKKVLTSFGDAIKNMDNLKGAFAKLSELHCDKLHVDPENFKLLGNVLVIVLAKYFG  162
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQ+A+QK+VAGVA ALAHKYH
+Sbjct  163  KEFTPQVQSAWQKLVAGVATALAHKYH  189
+
+
+
+
+>hemoglobin subunit epsilon [Pongo pygmaeus]
+Sequence ID: XP_054297301.1 Length: 192
+Range 1: 46 to 192
+
+Score:243 bits(619), Expect:3e-79, 
+Method:Compositional matrix adjust., 
+Identities:112/147(76%), Positives:131/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+AVT+LW K+NV+E GGEALGRLLVVYPWTQRFF+SFG+LS+P A++GNPK
+Sbjct  46   MVHFTAEEKAAVTSLWSKMNVEEAGGEALGRLLVVYPWTQRFFDSFGNLSSPSAILGNPK  105
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + ++DNLK TFA LSELHCDKLHVDPENF+LLGNV+V +LA HFG
+Sbjct  106  VKAHGKKVLTSFGDAIKNMDNLKTTFAKLSELHCDKLHVDPENFKLLGNVMVIILATHFG  165
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA+QK+V+ VA ALAHKYH
+Sbjct  166  KEFTPEVQAAWQKLVSAVAIALAHKYH  192
+
+
+
+
+>hemoglobin subunit epsilon [Pan troglodytes]
+Sequence ID: NP_001129304.1 Length: 147
+Range 1: 1 to 147
+
+Score:240 bits(613), Expect:5e-79, 
+Method:Compositional matrix adjust., 
+Identities:111/147(76%), Positives:130/147(88%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+AVT+LW K+NV+E GGEALGRLLVVYPWTQRFF+SFG+LS+P A++GNPK
+Sbjct  1    MVHFTAEEKAAVTSLWSKMNVEEAGGEALGRLLVVYPWTQRFFDSFGNLSSPSAILGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F D + ++DNLK  FA LSELHCDKLHVDPENF+LLGNV+V +LA HFG
+Sbjct  61   VKAHGKKVLTSFGDAIKNMDNLKPAFAKLSELHCDKLHVDPENFKLLGNVMVIILATHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA+QK+V+ VA ALAHKYH
+Sbjct  121  KEFTPEVQAAWQKLVSAVAIALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit epsilon; AltName: Full=Epsilon-globin; AltName: Full=Hemoglobin epsilon chain [Eulemur fulvus fulvus]
+Sequence ID: P08223.2 Length: 147
+Range 1: 1 to 147
+
+Score:240 bits(613), Expect:5e-79, 
+Method:Compositional matrix adjust., 
+Identities:110/147(75%), Positives:130/147(88%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEKS + +LWGKVNV+E GGEALGRLLVVYPWTQRFF++FG+LS+  A++GNPK
+Sbjct  1    MVHFTAEEKSTILSLWGKVNVEEAGGEALGRLLVVYPWTQRFFDNFGNLSSASAILGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F + + ++DNLKG FA LSELHCDKLHVDPENF+LLGNV+V +LA HFG
+Sbjct  61   VKAHGKKVLTSFGEAVKNMDNLKGAFAKLSELHCDKLHVDPENFKLLGNVMVIILATHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA+QK+V+GVA ALAHKYH
+Sbjct  121  KEFTPDVQAAWQKLVSGVATALAHKYH  147
+
+
+
+
+>hemoglobin subunit theta isoform 3-T3 [Ctenodactylus gundi]
+Sequence ID: KAM5247591.1 Length: 147
+Range 1: 1 to 147
+
+Score:240 bits(613), Expect:6e-79, 
+Method:Compositional matrix adjust., 
+Identities:111/147(76%), Positives:131/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MV+ T EEK+ VT+LWGKVNV+E GGEALGRLLVVYPWTQRFF+SFG+LS+P A+MGNPK
+Sbjct  1    MVNFTSEEKALVTSLWGKVNVEETGGEALGRLLVVYPWTQRFFDSFGNLSSPSAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F + + ++DNLKG FA LSELHCDKLHVDPENF+LLGN++V VLA HFG
+Sbjct  61   VKAHGKKVLTSFGEAVKNMDNLKGAFAKLSELHCDKLHVDPENFKLLGNMIVIVLADHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            ++FTP VQAA+QK+VAGVA AL HKYH
+Sbjct  121  EDFTPEVQAAWQKMVAGVATALGHKYH  147
+
+
+
+
+>PREDICTED: hemoglobin subunit beta [Galeopterus variegatus]
+Sequence ID: XP_008569536.1 Length: 147
+Range 1: 1 to 147
+
+Score:240 bits(613), Expect:6e-79, 
+Method:Compositional matrix adjust., 
+Identities:125/147(85%), Positives:133/147(90%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEK  ++ LW KVNVD+VGGEALGRLLVVYPWTQRFF  FGDLS+ DA+M NPK
+Sbjct  1    MVHLTPEEKGEISNLWSKVNVDDVGGEALGRLLVVYPWTQRFFGHFGDLSSADAIMHNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL AFSDGL HLDNLK TFA LSELHCDKLHVDPENFRLLGNVLV VLAHHFG
+Sbjct  61   VKAHGKKVLSAFSDGLQHLDNLKETFAKLSELHCDKLHVDPENFRLLGNVLVVVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTP VQ++YQKVVAGVANALAHKYH
+Sbjct  121  KDFTPHVQSSYQKVVAGVANALAHKYH  147
+
+
+
+
+>PREDICTED: hemoglobin subunit theta [Dipodomys ordii]
+Sequence ID: XP_012869643.1 Length: 147
+Range 1: 1 to 147
+
+Score:240 bits(612), Expect:8e-79, 
+Method:Compositional matrix adjust., 
+Identities:110/147(75%), Positives:129/147(87%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHL  EEK+ +  LW KVNV+E GGEALGRLLVVYPWTQRFF+SFG++S+P A+MGNP+
+Sbjct  1    MVHLNSEEKALINGLWSKVNVEETGGEALGRLLVVYPWTQRFFDSFGNMSSPSAIMGNPR  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL +F + + ++DNLK TFA LSELHCDKLHVDPENFRLLGNVL+ VL+ HFG
+Sbjct  61   VKAHGKKVLTSFGEAVKNMDNLKTTFAKLSELHCDKLHVDPENFRLLGNVLLIVLSSHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTP VQAA+QK+VAGVA ALAHKYH
+Sbjct  121  KDFTPEVQAAWQKLVAGVATALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Kogia breviceps]
+Sequence ID: XP_058925545.1 Length: 147
+Range 1: 1 to 147
+
+Score:240 bits(612), Expect:8e-79, 
+Method:Compositional matrix adjust., 
+Identities:124/147(84%), Positives:132/147(89%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEKSAVTALW KVNV+E+GGEALGRLLVVYPWTQRFFE FGDLST DAVM N  
+Sbjct  1    MVHLTAEEKSAVTALWAKVNVEEIGGEALGRLLVVYPWTQRFFEHFGDLSTADAVMKNAS  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VK+HGKKVL +FS+GL H DNLKGTFA LSELHCDKLHVDPENFRLLGNVLV VLA HFG
+Sbjct  61   VKSHGKKVLASFSEGLKHFDNLKGTFAELSELHCDKLHVDPENFRLLGNVLVVVLARHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP +Q A+QK+VAGVANALAHKYH
+Sbjct  121  KEFTPELQTAFQKLVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit epsilon isoform 4-T4 [Capra hircus]
+Sequence ID: YFO35200.1 Length: 147
+Range 1: 1 to 147
+
+Score:240 bits(612), Expect:9e-79, 
+Method:Compositional matrix adjust., 
+Identities:110/147(75%), Positives:129/147(87%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH T EEK+AV +LW KVNV+ VGGE+L RLL+VYPWTQRFF+SFG+L +  A+MGNPK
+Sbjct  1    MVHFTTEEKAAVASLWAKVNVEVVGGESLARLLIVYPWTQRFFDSFGNLCSESAIMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHG+KVL +F + + H+D+LKGTFA LSELHCDKLHVDPENFRLLGNVLV VLA HFG
+Sbjct  61   VKAHGRKVLNSFGNAIKHMDDLKGTFADLSELHCDKLHVDPENFRLLGNVLVIVLARHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP +QA +QKVVAGVA+ALAH+YH
+Sbjct  121  KEFTPELQAEFQKVVAGVASALAHRYH  147
+
+
+
+
+>hemoglobin subunit delta-B [Pseudosoriculus fumidus]
+Sequence ID: AFH54892.1 Length: 147
+Range 1: 1 to 147
+
+Score:239 bits(611), Expect:1e-78, 
+Method:Compositional matrix adjust., 
+Identities:123/147(84%), Positives:136/147(92%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVH++ EEKSA+TALWGKVNVD+VGGEALGRLLVVYPWTQRFF+SFGDLS+  AVMGNPK
+Sbjct  1    MVHMSGEEKSAITALWGKVNVDDVGGEALGRLLVVYPWTQRFFDSFGDLSSASAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVL + +DG+ ++DNLKGTFA LSELHCDKLHVDPENFRLLGNVLV VLA HFG
+Sbjct  61   VKAHGKKVLMSMADGVNNMDNLKGTFAKLSELHCDKLHVDPENFRLLGNVLVVVLARHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAA+QK+VAGVA ALAHKYH
+Sbjct  121  KEFTPTVQAAFQKLVAGVATALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta-like [Mesocricetus auratus]
+Sequence ID: XP_040613328.1 Length: 147
+Range 1: 1 to 147
+
+Score:239 bits(610), Expect:1e-78, 
+Method:Compositional matrix adjust., 
+Identities:111/147(76%), Positives:128/147(87%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT  EK+ VT LWGKV+V  +G E+L R+L+VYPWTQRFFE FGDLS+  AVM N +
+Sbjct  1    MVHLTDAEKALVTGLWGKVDVPVIGAESLARMLIVYPWTQRFFEHFGDLSSASAVMSNAQ  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKV+ +F+DGL HLDNLKGTF+TLSELHCDKLHVDPENFRLLGN+++ VL+HH G
+Sbjct  61   VKAHGKKVIHSFADGLKHLDNLKGTFSTLSELHCDKLHVDPENFRLLGNMIIIVLSHHLG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP  QAA+QKVVAGVANALAHKYH
+Sbjct  121  KEFTPCAQAAFQKVVAGVANALAHKYH  147
+
+
+
+
+
+
+
+		
+
+
