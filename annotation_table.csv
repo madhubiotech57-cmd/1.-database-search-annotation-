@@ -1,0 +1,6 @@
+Rank,Accession_ID,Protein_Description,Organism,Query_Cover,E_value,Percent_Identity
+1,NP_000509.1,Hemoglobin subunit beta,Homo sapiens (Human),100%,1e-103,100.00%
+2,XP_001164488.1,Hemoglobin subunit beta,Pan troglodytes (Chimpanzee),100%,1e-103,100.00%
+3,NP_001157485.1,Hemoglobin subunit beta,Gorilla gorilla (Western gorilla),100%,4e-103,99.32%
+4,NP_001036094.1,Hemoglobin subunit beta,Macaca mulatta (Rhesus macaque),100%,3e-97,94.56%
+5,NP_032246.2,Hemoglobin subunit beta-1,Mus musculus (House mouse),100%,2e-80,80.27%
